@@ -41,7 +41,7 @@ import FadeInSection from './components/FadeInSection';
 - ✅ Theme color meta tag
 
 **SEO Features:**
-- Optimized title: "Sangharsh G Ganvir - Sr. Product Designer & UX Lead"
+- Optimized title: "Sangharsh G Ganvir - Sr. Product Designer"
 - Compelling meta description with keywords
 - Social media preview images configured
 - Schema.org Person markup for rich snippets
@@ -81,7 +81,7 @@ Create these icon files and place them in the `public` folder. You can use tools
 
 **Alt Text:**
 - Updated hero image alt text to be descriptive
-- Format: "Sangharsh G Ganvir - Sr. Product Designer & UX Lead"
+- Format: "Sangharsh G Ganvir - Sr. Product Designer"
 
 **Keyboard Navigation:**
 - All interactive elements are keyboard accessible

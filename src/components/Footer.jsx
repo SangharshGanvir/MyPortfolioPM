@@ -12,7 +12,7 @@ const Footer = ({ isProjectPage = false }) => {
               © {currentYear} Sangharsh G Ganvir. All rights reserved.
             </p>
             <p className="text-xs text-gray-500 mt-1">
-              Senior Product Designer & UX Lead
+              Sr. Product Designer
             </p>
             <p className="text-xs text-gray-600 mt-0.5">
               Designing thoughtful digital products for complex domains.

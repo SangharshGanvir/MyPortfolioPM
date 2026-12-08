@@ -19,8 +19,7 @@ const Home = () => {
             </div>
             
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 md:mb-6 leading-tight">
-              Sr. Product Designer<br />
-              <span className="text-gray-500">& UX Lead</span>
+              Sr. Product Designer
             </h1>
             
             <p className="text-lg sm:text-xl md:text-2xl text-gray-300 mb-6 md:mb-8 leading-relaxed">
@@ -67,7 +66,7 @@ const Home = () => {
             <div className="aspect-[3/4] rounded-xl md:rounded-2xl overflow-hidden bg-gradient-to-br from-primary/20 to-transparent border border-dark-border group cursor-pointer">
               <img 
                 src="/hero-image.jpeg" 
-                alt="Sangharsh G Ganvir - Sr. Product Designer & UX Lead"
+                alt="Sangharsh G Ganvir - Sr. Product Designer"
                 loading="eager"
                 className="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
               />
