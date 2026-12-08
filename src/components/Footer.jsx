@@ -1,4 +1,5 @@
-import { Linkedin, Github } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Linkedin, Github, Gamepad2 } from 'lucide-react';
 
 const Footer = ({ isProjectPage = false }) => {
   const currentYear = new Date().getFullYear();
@@ -20,7 +21,15 @@ const Footer = ({ isProjectPage = false }) => {
           </div>
           
           <div className="flex items-center gap-6">
-            <a 
+            <Link
+              to="/games"
+              className="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-primary transition-colors"
+            >
+              <Gamepad2 size={20} />
+              Mini Games
+            </Link>
+            <span className="h-5 w-px bg-dark-border" aria-hidden="true"></span>
+            <a
               href="https://linkedin.com/in/sangharsh-ganvir" 
               target="_blank" 
               rel="noopener noreferrer"
