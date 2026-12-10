@@ -2,6 +2,17 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, LayoutDashboard, Brain, Search, Lightbulb, Palette, TrendingUp, BookOpen, Clock, XCircle, Users, Target, AlertCircle, ExternalLink } from 'lucide-react';
 import ImagePreview from '../../components/ImagePreview';
+
+// Case-study sections, in page order (used by the sidebar and scroll tracking).
+const sections = [
+  { id: 'overview', label: 'Overview', icon: LayoutDashboard },
+  { id: 'challenge', label: 'Challenge', icon: Brain },
+  { id: 'research', label: 'Research', icon: Search },
+  { id: 'strategy', label: 'Strategy', icon: Lightbulb },
+  { id: 'design', label: 'Design', icon: Palette },
+  { id: 'impact', label: 'Impact', icon: TrendingUp },
+  { id: 'reflection', label: 'Reflection', icon: BookOpen },
+];
 
 const AIJobMatchingPlatform = () => {
   const [activeSection, setActiveSection] = useState('overview');
@@ -52,15 +63,6 @@ const AIJobMatchingPlatform = () => {
     { src: '/talent-ai/42-loading-skeleton.webp', alt: 'Loading Skeleton', label: 'Loading Skeleton' },
   ];
 
-  const sections = [
-    { id: 'overview', label: 'Overview', icon: LayoutDashboard },
-    { id: 'challenge', label: 'Challenge', icon: Brain },
-    { id: 'research', label: 'Research', icon: Search },
-    { id: 'strategy', label: 'Strategy', icon: Lightbulb },
-    { id: 'design', label: 'Design', icon: Palette },
-    { id: 'impact', label: 'Impact', icon: TrendingUp },
-    { id: 'reflection', label: 'Reflection', icon: BookOpen },
-  ];
 
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId);
@@ -86,7 +88,7 @@ const AIJobMatchingPlatform = () => {
       }
     };
 
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 

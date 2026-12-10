@@ -41,7 +41,7 @@ export function roundRect(ctx, x, y, w, h, r) {
 }
 
 export function text(ctx, str, x, y, { size = 16, color = '#fff', align = 'center', weight = 600, baseline = 'middle', stroke, font } = {}) {
-  ctx.font = font ?? `${weight} ${size}px Inter, system-ui, sans-serif`;
+  ctx.font = font ?? `${weight} ${size}px 'Inter Variable', Inter, system-ui, sans-serif`;
   ctx.textAlign = align;
   ctx.textBaseline = baseline;
   if (stroke) {

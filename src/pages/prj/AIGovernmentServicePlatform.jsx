@@ -1,19 +1,21 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, LayoutDashboard, Brain, Search, Lightbulb, Palette, TrendingUp, BookOpen, FileText, AlertCircle, Users, Shield, CheckCircle } from 'lucide-react';
+
+// Case-study sections, in page order (used by the sidebar and scroll tracking).
+const sections = [
+  { id: 'overview', label: 'Overview', icon: LayoutDashboard },
+  { id: 'challenge', label: 'Challenge', icon: Brain },
+  { id: 'research', label: 'Research', icon: Search },
+  { id: 'strategy', label: 'Strategy', icon: Lightbulb },
+  { id: 'design', label: 'Design', icon: Palette },
+  { id: 'impact', label: 'Impact', icon: TrendingUp },
+  { id: 'reflection', label: 'Reflection', icon: BookOpen },
+];
 
 const AIGovernmentServicePlatform = () => {
   const [activeSection, setActiveSection] = useState('overview');
 
-  const sections = [
-    { id: 'overview', label: 'Overview', icon: LayoutDashboard },
-    { id: 'challenge', label: 'Challenge', icon: Brain },
-    { id: 'research', label: 'Research', icon: Search },
-    { id: 'strategy', label: 'Strategy', icon: Lightbulb },
-    { id: 'design', label: 'Design', icon: Palette },
-    { id: 'impact', label: 'Impact', icon: TrendingUp },
-    { id: 'reflection', label: 'Reflection', icon: BookOpen },
-  ];
 
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId);
@@ -39,7 +41,7 @@ const AIGovernmentServicePlatform = () => {
       }
     };
 
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 

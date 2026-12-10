@@ -12,7 +12,7 @@ const TOLERANCE = SIZE * 0.08; // mean error that scores zero
 
 const FONTS = [
   { id: 'serif', label: 'Serif', family: 'Georgia, "Times New Roman", serif', weight: 400 },
-  { id: 'sans', label: 'Sans bold', family: 'Inter, system-ui, sans-serif', weight: 700 },
+  { id: 'sans', label: 'Sans bold', family: "'Inter Variable', Inter, system-ui, sans-serif", weight: 700 },
 ];
 
 const WORDS = ['AVATAR', 'LAYOUT', 'Wavy', 'KERNING', 'Vortex', 'GRAVITY', 'Fjord', 'AWKWARD', 'TRAVEL', 'Yawning', 'PALETTE', 'Tycoon', 'VOYAGE', 'Wolf', 'ATLAS', 'Typeface', 'FLYWAY', 'Avenue'];
@@ -69,7 +69,7 @@ const LetterSpacing = () => {
   const start = async () => {
     // Make sure the web font is ready before measuring it
     try {
-      await document.fonts?.load(`700 ${SIZE}px Inter`);
+      await document.fonts?.load(`700 ${SIZE}px 'Inter Variable'`);
     } catch {
       /* fall back to whatever is available */
     }

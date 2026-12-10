@@ -1,7 +1,8 @@
-import { Suspense } from 'react';
+import { Suspense, useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import Header from './Header';
 import Footer from './Footer';
+import { applyPageMeta } from '../utils/pageMeta';
 
 // Shown inside the page area (header and footer stay put) while a page's code downloads.
 const PageFallback = () => (
@@ -13,6 +14,10 @@ const PageFallback = () => (
 const Layout = () => {
   const location = useLocation();
   const isProjectPage = location.pathname.startsWith('/projects/');
+
+  useEffect(() => {
+    applyPageMeta(location.pathname);
+  }, [location.pathname]);
 
   return (
     <div className="min-h-screen flex flex-col">
