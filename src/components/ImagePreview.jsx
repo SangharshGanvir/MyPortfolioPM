@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Eye } from 'lucide-react';
 import ImageGallery from './ImageGallery';
+import { thumbOf } from '../utils/images';
 
 const ImagePreview = ({ images, title }) => {
   const [isGalleryOpen, setIsGalleryOpen] = useState(false);
@@ -24,8 +25,10 @@ const ImagePreview = ({ images, title }) => {
           >
             <div className="aspect-[4/3] overflow-hidden">
               <img
-                src={image.src}
+                src={thumbOf(image.src)}
                 alt={image.alt}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-300"
               />
             </div>

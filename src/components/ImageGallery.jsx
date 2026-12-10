@@ -1,8 +1,15 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
+import { thumbOf } from '../utils/images';
 
 const ImageGallery = ({ images, title, onClose }) => {
   const [selectedIndex, setSelectedIndex] = useState(0);
+  const dialogRef = useRef(null);
+
+  // Take focus on open so Escape and the arrow keys work without clicking first.
+  useEffect(() => {
+    dialogRef.current?.focus();
+  }, []);
 
   const goToPrevious = () => {
     setSelectedIndex((prev) => (prev === 0 ? images.length - 1 : prev - 1));
@@ -20,10 +27,14 @@ const ImageGallery = ({ images, title, onClose }) => {
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center"
+      ref={dialogRef}
+      role="dialog"
+      aria-modal="true"
+      aria-label={title}
+      className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center outline-none"
       onClick={onClose}
       onKeyDown={handleKeyDown}
-      tabIndex={0}
+      tabIndex={-1}
     >
       {/* Close Button */}
       <button
@@ -84,6 +95,8 @@ const ImageGallery = ({ images, title, onClose }) => {
                 {images.map((image, index) => (
                   <button
                     key={index}
+                    aria-label={`Show ${image.label || image.alt}`}
+                    aria-current={index === selectedIndex}
                     onClick={(e) => {
                       e.stopPropagation();
                       setSelectedIndex(index);
@@ -95,8 +108,10 @@ const ImageGallery = ({ images, title, onClose }) => {
                     }`}
                   >
                     <img
-                      src={image.src}
+                      src={thumbOf(image.src)}
                       alt={image.alt}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover"
                     />
                   </button>

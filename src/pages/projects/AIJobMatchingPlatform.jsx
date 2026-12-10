@@ -8,48 +8,48 @@ const AIJobMatchingPlatform = () => {
 
   // Web Dashboard Images
   const webImages = [
-    { src: '/talent-ai/01-dashboard-foundation.png', alt: 'Dashboard Foundation', label: 'Dashboard Foundation' },
-    { src: '/talent-ai/02-component-library.png', alt: 'Component Library', label: 'Component Library' },
-    { src: '/talent-ai/03-job-management.png', alt: 'Job Management', label: 'Job Management' },
-    { src: '/talent-ai/04-dashboard-foundation-v2.png', alt: 'Dashboard V2', label: 'Dashboard V2' },
-    { src: '/talent-ai/05-candidates-management.png', alt: 'Candidates Management', label: 'Candidates Management' },
-    { src: '/talent-ai/06-candidate-profile.png', alt: 'Candidate Profile', label: 'Candidate Profile' },
-    { src: '/talent-ai/07-hiring-pipeline-kanban.png', alt: 'Hiring Pipeline', label: 'Hiring Pipeline' },
-    { src: '/talent-ai/08-job-management-view.png', alt: 'Job Management View', label: 'Job Management View' },
-    { src: '/talent-ai/09-ai-hiring-analytics.png', alt: 'AI Analytics', label: 'AI Analytics' },
-    { src: '/talent-ai/10-ai-hiring-analytics-v2.png', alt: 'AI Analytics V2', label: 'AI Analytics V2' },
-    { src: '/talent-ai/11-settings-configuration.png', alt: 'Settings', label: 'Settings' },
-    { src: '/talent-ai/12-login-screen.png', alt: 'Login Screen', label: 'Login Screen' },
-    { src: '/talent-ai/13-signup-screen.png', alt: 'Signup Screen', label: 'Signup Screen' },
-    { src: '/talent-ai/14-forgot-password.png', alt: 'Forgot Password', label: 'Forgot Password' },
-    { src: '/talent-ai/15-reset-password.png', alt: 'Reset Password', label: 'Reset Password' },
-    { src: '/talent-ai/16-recruiter-dashboard.png', alt: 'Recruiter Dashboard', label: 'Recruiter Dashboard' },
-    { src: '/talent-ai/17-jobs-management-list.png', alt: 'Jobs List', label: 'Jobs List' },
-    { src: '/talent-ai/18-job-creation-form.png', alt: 'Job Creation', label: 'Job Creation' },
-    { src: '/talent-ai/19-job-creation-form-v2.png', alt: 'Job Creation V2', label: 'Job Creation V2' },
-    { src: '/talent-ai/20-job-detail-view.png', alt: 'Job Detail', label: 'Job Detail' },
-    { src: '/talent-ai/21-job-detail-view-v2.png', alt: 'Job Detail V2', label: 'Job Detail V2' },
-    { src: '/talent-ai/22-candidate-quick-view.png', alt: 'Candidate Quick View', label: 'Candidate Quick View' },
-    { src: '/talent-ai/23-applications-table.png', alt: 'Applications Table', label: 'Applications Table' },
-    { src: '/talent-ai/24-application-detail.png', alt: 'Application Detail', label: 'Application Detail' },
-    { src: '/talent-ai/25-interview-scheduler.png', alt: 'Interview Scheduler', label: 'Interview Scheduler' },
-    { src: '/talent-ai/26-interview-feedback.png', alt: 'Interview Feedback', label: 'Interview Feedback' },
-    { src: '/talent-ai/27-messaging-center.png', alt: 'Messaging Center', label: 'Messaging Center' },
-    { src: '/talent-ai/28-new-message-modal.png', alt: 'New Message', label: 'New Message' },
-    { src: '/talent-ai/29-notifications-dropdown.png', alt: 'Notifications', label: 'Notifications' },
-    { src: '/talent-ai/30-hiring-analytics-dashboard.png', alt: 'Hiring Analytics', label: 'Hiring Analytics' },
-    { src: '/talent-ai/31-account-settings.png', alt: 'Account Settings', label: 'Account Settings' },
-    { src: '/talent-ai/32-change-password.png', alt: 'Change Password', label: 'Change Password' },
-    { src: '/talent-ai/33-team-management.png', alt: 'Team Management', label: 'Team Management' },
-    { src: '/talent-ai/34-admin-analytics.png', alt: 'Admin Analytics', label: 'Admin Analytics' },
-    { src: '/talent-ai/35-user-management.png', alt: 'User Management', label: 'User Management' },
-    { src: '/talent-ai/36-deletion-confirmation.png', alt: 'Deletion Confirmation', label: 'Deletion Confirmation' },
-    { src: '/talent-ai/37-success-toast.png', alt: 'Success Toast', label: 'Success Toast' },
-    { src: '/talent-ai/38-error-alert.png', alt: 'Error Alert', label: 'Error Alert' },
-    { src: '/talent-ai/39-job-filter-drawer.png', alt: 'Job Filter', label: 'Job Filter' },
-    { src: '/talent-ai/40-candidate-action-drawer.png', alt: 'Candidate Actions', label: 'Candidate Actions' },
-    { src: '/talent-ai/41-empty-state.png', alt: 'Empty State', label: 'Empty State' },
-    { src: '/talent-ai/42-loading-skeleton.png', alt: 'Loading Skeleton', label: 'Loading Skeleton' },
+    { src: '/talent-ai/01-dashboard-foundation.webp', alt: 'Dashboard Foundation', label: 'Dashboard Foundation' },
+    { src: '/talent-ai/02-component-library.webp', alt: 'Component Library', label: 'Component Library' },
+    { src: '/talent-ai/03-job-management.webp', alt: 'Job Management', label: 'Job Management' },
+    { src: '/talent-ai/04-dashboard-foundation-v2.webp', alt: 'Dashboard V2', label: 'Dashboard V2' },
+    { src: '/talent-ai/05-candidates-management.webp', alt: 'Candidates Management', label: 'Candidates Management' },
+    { src: '/talent-ai/06-candidate-profile.webp', alt: 'Candidate Profile', label: 'Candidate Profile' },
+    { src: '/talent-ai/07-hiring-pipeline-kanban.webp', alt: 'Hiring Pipeline', label: 'Hiring Pipeline' },
+    { src: '/talent-ai/08-job-management-view.webp', alt: 'Job Management View', label: 'Job Management View' },
+    { src: '/talent-ai/09-ai-hiring-analytics.webp', alt: 'AI Analytics', label: 'AI Analytics' },
+    { src: '/talent-ai/10-ai-hiring-analytics-v2.webp', alt: 'AI Analytics V2', label: 'AI Analytics V2' },
+    { src: '/talent-ai/11-settings-configuration.webp', alt: 'Settings', label: 'Settings' },
+    { src: '/talent-ai/12-login-screen.webp', alt: 'Login Screen', label: 'Login Screen' },
+    { src: '/talent-ai/13-signup-screen.webp', alt: 'Signup Screen', label: 'Signup Screen' },
+    { src: '/talent-ai/14-forgot-password.webp', alt: 'Forgot Password', label: 'Forgot Password' },
+    { src: '/talent-ai/15-reset-password.webp', alt: 'Reset Password', label: 'Reset Password' },
+    { src: '/talent-ai/16-recruiter-dashboard.webp', alt: 'Recruiter Dashboard', label: 'Recruiter Dashboard' },
+    { src: '/talent-ai/17-jobs-management-list.webp', alt: 'Jobs List', label: 'Jobs List' },
+    { src: '/talent-ai/18-job-creation-form.webp', alt: 'Job Creation', label: 'Job Creation' },
+    { src: '/talent-ai/19-job-creation-form-v2.webp', alt: 'Job Creation V2', label: 'Job Creation V2' },
+    { src: '/talent-ai/20-job-detail-view.webp', alt: 'Job Detail', label: 'Job Detail' },
+    { src: '/talent-ai/21-job-detail-view-v2.webp', alt: 'Job Detail V2', label: 'Job Detail V2' },
+    { src: '/talent-ai/22-candidate-quick-view.webp', alt: 'Candidate Quick View', label: 'Candidate Quick View' },
+    { src: '/talent-ai/23-applications-table.webp', alt: 'Applications Table', label: 'Applications Table' },
+    { src: '/talent-ai/24-application-detail.webp', alt: 'Application Detail', label: 'Application Detail' },
+    { src: '/talent-ai/25-interview-scheduler.webp', alt: 'Interview Scheduler', label: 'Interview Scheduler' },
+    { src: '/talent-ai/26-interview-feedback.webp', alt: 'Interview Feedback', label: 'Interview Feedback' },
+    { src: '/talent-ai/27-messaging-center.webp', alt: 'Messaging Center', label: 'Messaging Center' },
+    { src: '/talent-ai/28-new-message-modal.webp', alt: 'New Message', label: 'New Message' },
+    { src: '/talent-ai/29-notifications-dropdown.webp', alt: 'Notifications', label: 'Notifications' },
+    { src: '/talent-ai/30-hiring-analytics-dashboard.webp', alt: 'Hiring Analytics', label: 'Hiring Analytics' },
+    { src: '/talent-ai/31-account-settings.webp', alt: 'Account Settings', label: 'Account Settings' },
+    { src: '/talent-ai/32-change-password.webp', alt: 'Change Password', label: 'Change Password' },
+    { src: '/talent-ai/33-team-management.webp', alt: 'Team Management', label: 'Team Management' },
+    { src: '/talent-ai/34-admin-analytics.webp', alt: 'Admin Analytics', label: 'Admin Analytics' },
+    { src: '/talent-ai/35-user-management.webp', alt: 'User Management', label: 'User Management' },
+    { src: '/talent-ai/36-deletion-confirmation.webp', alt: 'Deletion Confirmation', label: 'Deletion Confirmation' },
+    { src: '/talent-ai/37-success-toast.webp', alt: 'Success Toast', label: 'Success Toast' },
+    { src: '/talent-ai/38-error-alert.webp', alt: 'Error Alert', label: 'Error Alert' },
+    { src: '/talent-ai/39-job-filter-drawer.webp', alt: 'Job Filter', label: 'Job Filter' },
+    { src: '/talent-ai/40-candidate-action-drawer.webp', alt: 'Candidate Actions', label: 'Candidate Actions' },
+    { src: '/talent-ai/41-empty-state.webp', alt: 'Empty State', label: 'Empty State' },
+    { src: '/talent-ai/42-loading-skeleton.webp', alt: 'Loading Skeleton', label: 'Loading Skeleton' },
   ];
 
   const sections = [
@@ -184,28 +184,21 @@ const AIJobMatchingPlatform = () => {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                     </svg>
                   </a>
-                  <a 
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-secondary inline-flex items-center justify-center gap-2"
+                  {/* No links yet: shown as "coming soon" instead of opening a blank tab. */}
+                  <span
+                    aria-disabled="true"
+                    className="btn-secondary inline-flex items-center justify-center gap-2 opacity-60 cursor-not-allowed"
                   >
                     Miro Mindmap
-                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                    </svg>
-                  </a>
-                  <a 
-                    href="#"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-secondary inline-flex items-center justify-center gap-2"
+                    <span className="text-xs font-normal">· coming soon</span>
+                  </span>
+                  <span
+                    aria-disabled="true"
+                    className="btn-secondary inline-flex items-center justify-center gap-2 opacity-60 cursor-not-allowed"
                   >
                     Notion Case Study
-                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                    </svg>
-                  </a>
+                    <span className="text-xs font-normal">· coming soon</span>
+                  </span>
                 </div>
 
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
@@ -232,9 +225,10 @@ const AIJobMatchingPlatform = () => {
               <div className="relative">
                 <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
                   <img 
-                    src="/talent-ai/16-recruiter-dashboard.png" 
+                    src="/talent-ai/16-recruiter-dashboard.webp" 
                     alt="TalentAI Recruiter Dashboard"
                     className="w-full h-full object-cover"
+                    fetchPriority="high"
                   />
                 </div>
               </div>

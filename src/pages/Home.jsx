@@ -68,6 +68,7 @@ const Home = () => {
                 src="/hero-image.jpeg" 
                 alt="Sangharsh G Ganvir - Sr. Product Designer"
                 loading="eager"
+                fetchPriority="high"
                 className="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
               />
             </div>

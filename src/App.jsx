@@ -1,18 +1,19 @@
-import { useEffect } from 'react';
+import { lazy, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import Layout from './components/Layout';
-import Loader from './components/Loader';
 import Home from './pages/Home';
-import Work from './pages/Work';
-import About from './pages/About';
-import Contact from './pages/Contact';
-import LetsTalk from './pages/LetsTalk';
-// import SmartHealthcareAccessPlatform from './pages/projects/SmartHealthcareAccessPlatform';
-import AIJobMatchingPlatform from './pages/projects/AIJobMatchingPlatform';
-// import AIGovernmentServicePlatform from './pages/projects/AIGovernmentServicePlatform';
-import NeuroCareAI from './pages/projects/NeuroCareAI';
-import Games from './pages/Games';
-import NotFound from './pages/NotFound';
+
+// Home ships in the main bundle; every other page is fetched when first visited.
+const Work = lazy(() => import('./pages/Work'));
+const About = lazy(() => import('./pages/About'));
+const Contact = lazy(() => import('./pages/Contact'));
+const LetsTalk = lazy(() => import('./pages/LetsTalk'));
+const Games = lazy(() => import('./pages/Games'));
+const AIJobMatchingPlatform = lazy(() => import('./pages/projects/AIJobMatchingPlatform'));
+const NeuroCareAI = lazy(() => import('./pages/projects/NeuroCareAI'));
+const NotFound = lazy(() => import('./pages/NotFound'));
+// const SmartHealthcareAccessPlatform = lazy(() => import('./pages/projects/SmartHealthcareAccessPlatform'));
+// const AIGovernmentServicePlatform = lazy(() => import('./pages/projects/AIGovernmentServicePlatform'));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -27,7 +28,6 @@ function ScrollToTop() {
 function App() {
   return (
     <Router>
-      <Loader />
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Layout />}>

@@ -104,7 +104,7 @@ export const featuredProjects = [
   //   description: 'Patients struggled to access care quickly, and providers lacked tools to manage appointments efficiently. We built a dual-sided platform with AI-driven health insights that reduced booking friction and improved clinical decision-making.',
   //   role: 'End-to-End Product Design',
   //   impact: 'Reduced booking friction by 38% and introduced predictive health intelligence for providers.',
-  //   image: '/nurocare-ai/web/NeuroCare AI Landing Page-2.png',
+  //   image: '/nurocare-ai/web/NeuroCare AI Landing Page-2.webp',
   //   link: '/projects/neurocare-ai'
   // },
   {
@@ -116,7 +116,7 @@ export const featuredProjects = [
     role: 'End-to-End Product Design',
     impact: 'Reduced booking friction by 38% and introduced predictive health intelligence.',
     metric: '38% faster booking completion',
-    image: '/nurocare-ai/web/NeuroCare AI Landing Page-2.png',
+    image: '/nurocare-ai/web/NeuroCare AI Landing Page-2.webp',
     link: '/projects/neurocare-ai'
   },
   {
@@ -153,7 +153,7 @@ export const allWorks = [
     role: 'End-to-End Product Design',
     impact: 'Reduced booking friction by 38% and introduced predictive health intelligence.',
     metric: '38% faster booking completion',
-    image: '/nurocare-ai/web/NeuroCare AI Landing Page-2.png',
+    image: '/nurocare-ai/web/NeuroCare AI Landing Page-2.webp',
     link: '/projects/neurocare-ai'
   },
   // {
