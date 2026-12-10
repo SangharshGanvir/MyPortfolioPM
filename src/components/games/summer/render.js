@@ -129,7 +129,7 @@ export function panel(ctx, x, y, w, h, alpha = 0.78) {
 export function banner(ctx, str, x, y, { size = 24, color = '#fff', alpha = 1 } = {}) {
   ctx.save();
   ctx.globalAlpha = alpha;
-  ctx.font = `800 ${size}px Inter, system-ui, sans-serif`;
+  ctx.font = `800 ${size}px 'Inter Variable', Inter, system-ui, sans-serif`;
   const w = ctx.measureText(str).width + size * 1.4;
   panel(ctx, x - w / 2, y - size * 0.95, w, size * 1.9, 0.72);
   text(ctx, str, x, y + 1, { size, color, weight: 800 });

@@ -2,6 +2,17 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, LayoutDashboard, Brain, Search, Lightbulb, Palette, TrendingUp, BookOpen, Users, Target, Clock, Shield, ExternalLink } from 'lucide-react';
 import ImagePreview from '../../components/ImagePreview';
+
+// Case-study sections, in page order (used by the sidebar and scroll tracking).
+const sections = [
+  { id: 'overview', label: 'Overview', icon: LayoutDashboard },
+  { id: 'challenge', label: 'Challenge', icon: Brain },
+  { id: 'research', label: 'Research', icon: Search },
+  { id: 'strategy', label: 'Strategy', icon: Lightbulb },
+  { id: 'design', label: 'Design', icon: Palette },
+  { id: 'impact', label: 'Impact', icon: TrendingUp },
+  { id: 'reflection', label: 'Reflection', icon: BookOpen },
+];
 
 const NeuroCareAI = () => {
   const [activeSection, setActiveSection] = useState('overview');
@@ -94,15 +105,6 @@ const NeuroCareAI = () => {
     { src: '/nurocare-ai/web/NeuroCare UI Design System Foundation-6.webp', alt: 'Design System V7', label: 'Design System V7' },
   ];
 
-  const sections = [
-    { id: 'overview', label: 'Overview', icon: LayoutDashboard },
-    { id: 'challenge', label: 'Challenge', icon: Brain },
-    { id: 'research', label: 'Research', icon: Search },
-    { id: 'strategy', label: 'Strategy', icon: Lightbulb },
-    { id: 'design', label: 'Design', icon: Palette },
-    { id: 'impact', label: 'Impact', icon: TrendingUp },
-    { id: 'reflection', label: 'Reflection', icon: BookOpen },
-  ];
 
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId);
@@ -128,7 +130,7 @@ const NeuroCareAI = () => {
       }
     };
 
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 

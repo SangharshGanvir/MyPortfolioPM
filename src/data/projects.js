@@ -127,7 +127,7 @@ export const featuredProjects = [
     description: 'Job seekers were spending hours scrolling irrelevant listings. We designed a skill-based matching system that surfaces the right roles faster, increasing application completion by 45%.',
     role: 'UX Strategy',
     impact: 'Increased application completion by 45% through skill-based matching.',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80',
+    image: '/talent-ai/16-recruiter-dashboard.webp',
     link: '/projects/ai-job-matching-platform'
   },
   // {
@@ -177,7 +177,7 @@ export const allWorks = [
     role: 'UX Strategy',
     impact: 'Increased application completion by 45% through skill-based matching.',
     metric: '45% increase in application completion',
-    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80',
+    image: '/talent-ai/16-recruiter-dashboard.webp',
     link: '/projects/ai-job-matching-platform'
   },
   // {

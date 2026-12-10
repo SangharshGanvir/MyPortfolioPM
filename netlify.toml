@@ -14,10 +14,12 @@
 # Security headers for every response.
 # The sha256 in script-src allows only the one-line theme script in index.html;
 # if that script changes, recompute its hash or the theme will stop loading early.
+# Everything (fonts, images) is served from this site; to show an image from another
+# domain, add that domain to img-src.
 [[headers]]
   for = "/*"
   [headers.values]
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-91Ih5834+7Ev8vhtZHZ5qRyT88zRyix+Qx/zXgScmFU='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'sha256-91Ih5834+7Ev8vhtZHZ5qRyT88zRyix+Qx/zXgScmFU='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
     X-Frame-Options = "DENY"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"

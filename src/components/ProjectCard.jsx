@@ -11,6 +11,10 @@ const ProjectCard = ({ project }) => {
       <div className="image-wrapper aspect-video mb-4">
         <img 
           src={thumbOf(project.image)}
+          // High-density screens get the full-size image; others keep the 640px thumbnail.
+          // (encodeURI: srcset entries are space-separated and some file names contain spaces.)
+          srcSet={thumbOf(project.image) !== project.image ? `${encodeURI(thumbOf(project.image))} 640w, ${encodeURI(project.image)} 1600w` : undefined}
+          sizes="(min-width: 768px) 45vw, 100vw"
           alt={project.title}
           loading="lazy"
           decoding="async"
