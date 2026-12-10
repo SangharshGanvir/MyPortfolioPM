@@ -3,10 +3,63 @@ import { useSearchParams } from 'react-router-dom';
 import { ArrowLeft, Gamepad2, Keyboard, Search } from 'lucide-react';
 import FadeInSection from '../components/FadeInSection';
 
-const CATEGORIES = ['All', 'Summer Games', 'Brain Tests', 'Sports', 'Battle & Adventure', 'Brain & Strategy'];
+const CATEGORIES = ['All', 'Design Challenges', 'Summer Games', 'Brain Tests', 'Sports', 'Battle & Adventure', 'Brain & Strategy'];
 
 const summer = (file, name) => lazy(() => import(`../components/games/summer/${file}.jsx`).then((m) => ({ default: m[name] ?? m.default })));
 const brain = (file) => lazy(() => import(`../components/games/brain/${file}.jsx`));
+const design = (file) => lazy(() => import(`../components/games/design/${file}.jsx`));
+
+const DESIGN_CHALLENGES = [
+  {
+    id: 'critic', emoji: '🧐', name: 'Design Critic', category: 'Design Challenges', isNew: true,
+    description: 'Two versions of the same UI detail, one subtly flawed. Spot the better design and learn the principle behind it.',
+    tags: ['UI', 'Principles', 'Touch'],
+    controls: ['Click the better design, or press A / B', 'Each answer explains the principle', '12 rounds drawn from 18 principles'],
+    component: design('DesignCritic'),
+  },
+  {
+    id: 'kerning', emoji: '🔠', name: 'Letter Spacing', category: 'Design Challenges', isNew: true,
+    description: 'Fix the spacing in knocked-about words by eye, then compare your result with the type designer’s own spacing.',
+    tags: ['Typography', 'Mouse', 'Touch'],
+    controls: ['Drag the inner letters sideways', 'Click a letter, then ← → to fine-tune (Shift for bigger steps)', 'Tab picks the next letter; Enter checks', 'First and last letters are fixed'],
+    component: design('LetterSpacing'),
+  },
+  {
+    id: 'mixer', emoji: '🎚️', name: 'Colour Mixer', category: 'Design Challenges', isNew: true,
+    description: 'Match target colours with HSB or RGB sliders, side by side or from memory. Scored by perceptual difference (ΔE).',
+    tags: ['Colour', 'Sliders', 'Touch'],
+    controls: ['Drag the sliders to mix your colour', 'Compare to see your ΔE and what was off', 'From memory: the target hides after 3 seconds'],
+    component: design('ColourMixer'),
+  },
+  {
+    id: 'pixel', emoji: '📐', name: 'Pixel Precision', category: 'Design Challenges', isNew: true,
+    description: 'Centre it, even the gaps, match the margin, hit 16:9. Layout tasks by eye, scored to the pixel.',
+    tags: ['Layout', 'Mouse', 'Touch'],
+    controls: ['Drag anywhere on the artboard', 'Arrow keys nudge 1 px (Shift = 10 px)', 'Enter checks; the green outline shows the exact answer'],
+    component: design('PixelPrecision'),
+  },
+  {
+    id: 'contrast', emoji: '🌓', name: 'Contrast Sense', category: 'Design Challenges', isNew: true,
+    description: 'Judge WCAG contrast levels without a checker, or tune brand colours to pass AA with nothing to spare.',
+    tags: ['Accessibility', 'Colour'],
+    controls: ['Judge: pick the level, or press 1–4', 'Tune: slide the lightness until it just passes 4.5:1', 'Every answer shows the real ratio'],
+    component: design('ContrastSense'),
+  },
+  {
+    id: 'easing', emoji: '〰️', name: 'Easing Lab', category: 'Design Challenges', isNew: true,
+    description: 'Watch an animation and rebuild its cubic-bezier curve by dragging the handles until the motion matches.',
+    tags: ['Motion', 'Mouse', 'Touch'],
+    controls: ['Drag the two white handles', 'Replay both to compare the motion', 'Handles can go above 1 or below 0 for overshoot'],
+    component: design('EasingLab'),
+  },
+  {
+    id: 'value', emoji: '🌗', name: 'Value Scale', category: 'Design Challenges', isNew: true,
+    description: 'Order colours of different hues from lightest to darkest, then see them in greyscale. Harder every round.',
+    tags: ['Colour', 'Perception', 'Touch'],
+    controls: ['Click two swatches to swap them', 'After selecting one, ← → moves it', 'Check order to see the greyscale truth'],
+    component: design('ValueScale'),
+  },
+];
 
 const BRAIN_TESTS = [
   {
@@ -92,6 +145,7 @@ const NEW_PUZZLES = [
 ];
 
 const GAMES = [
+  ...DESIGN_CHALLENGES,
   {
     id: 'championship', emoji: '🏅', name: 'Summer Games Championship', category: 'Summer Games', isNew: true,
     description: 'Represent your team in six events back to back and fight your way up the medal table.',
@@ -249,7 +303,7 @@ const GAMES = [
     component: lazy(() => import('../components/games/MemoryMatch')),
   },
   {
-    id: 'color', emoji: '🎨', name: 'Hex Challenge', category: 'Brain & Strategy',
+    id: 'color', emoji: '🎨', name: 'Hex Challenge', category: 'Design Challenges',
     description: 'A designer’s test: can you spot the colour from its hex code?',
     tags: ['Design'],
     controls: ['Read the hex code', 'Pick the matching swatch — 10 rounds'],
@@ -333,7 +387,8 @@ const Games = () => {
           </div>
           <h1 className="section-title">Mini Games</h1>
           <p className="section-subtitle text-lg md:text-xl lg:text-2xl max-w-4xl">
-            Take a break. Summer Games events, brain tests, sports, battles, adventures and logic puzzles, all designed and built for the browser.
+            Take a break, or test your eye. Design challenges, Summer Games events, brain tests, sports, battles, adventures and logic puzzles, all
+            designed and built for the browser.
           </p>
         </div>
       </FadeInSection>
