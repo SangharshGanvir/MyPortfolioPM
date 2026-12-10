@@ -5,28 +5,25 @@ const FadeInSection = ({ children, delay = 0, className = '' }) => {
   const domRef = useRef();
 
   useEffect(() => {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          setTimeout(() => {
-            setVisible(true);
-          }, delay);
-        }
-      });
-    }, {
-      threshold: 0.1,
-      rootMargin: '0px 0px -100px 0px'
-    });
+    const node = domRef.current;
+    if (!node) return undefined;
+    let timer;
 
-    const currentRef = domRef.current;
-    if (currentRef) {
-      observer.observe(currentRef);
-    }
+    // Fade in once, then stop observing: the section never needs to hide again.
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          observer.disconnect();
+          timer = setTimeout(() => setVisible(true), delay);
+        }
+      },
+      { threshold: 0.1, rootMargin: '0px 0px -100px 0px' }
+    );
+    observer.observe(node);
 
     return () => {
-      if (currentRef) {
-        observer.unobserve(currentRef);
-      }
+      observer.disconnect();
+      clearTimeout(timer);
     };
   }, [delay]);
 

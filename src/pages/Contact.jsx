@@ -1,4 +1,4 @@
-import { Download, Linkedin, Twitter, Mail, MessageSquare } from 'lucide-react';
+import { Download, Linkedin, Github, Mail, MessageSquare } from 'lucide-react';
 import FadeInSection from '../components/FadeInSection';
 
 const Contact = () => {
@@ -165,21 +165,21 @@ const Contact = () => {
               >
                 <Linkedin size={24} />
               </a>
-              <a 
-                href="mailto:alex@example.com"
+              <a
+                href="mailto:sangharshganvir88@gmail.com"
                 className="text-gray-400 hover:text-primary transition-colors"
                 aria-label="Email"
               >
                 <Mail size={24} />
               </a>
-              <a 
-                href="https://twitter.com" 
+              <a
+                href="https://github.com/SangharshGanvir?tab=repositories"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-primary transition-colors"
-                aria-label="Twitter"
+                aria-label="GitHub"
               >
-                <Twitter size={24} />
+                <Github size={24} />
               </a>
               </div>
             </FadeInSection>
