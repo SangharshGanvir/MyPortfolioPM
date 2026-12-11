@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, LayoutDashboard, Brain, Search, Lightbulb, Palette, TrendingUp, BookOpen, Clock, XCircle, Users, Target, AlertCircle, ExternalLink } from 'lucide-react';
 import ImagePreview from '../../components/ImagePreview';
-
+
 // Case-study sections, in page order (used by the sidebar and scroll tracking).
 const sections = [
   { id: 'overview', label: 'Overview', icon: LayoutDashboard },
@@ -186,27 +186,12 @@ const AIJobMatchingPlatform = () => {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                     </svg>
                   </a>
-                  {/* No links yet: shown as "coming soon" instead of opening a blank tab. */}
-                  <span
-                    aria-disabled="true"
-                    className="btn-secondary inline-flex items-center justify-center gap-2 opacity-60 cursor-not-allowed"
-                  >
-                    Miro Mindmap
-                    <span className="text-xs font-normal">· coming soon</span>
-                  </span>
-                  <span
-                    aria-disabled="true"
-                    className="btn-secondary inline-flex items-center justify-center gap-2 opacity-60 cursor-not-allowed"
-                  >
-                    Notion Case Study
-                    <span className="text-xs font-normal">· coming soon</span>
-                  </span>
                 </div>
 
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                   <div>
                     <div className="text-xs text-gray-500 uppercase tracking-wide mb-2">ROLE</div>
-                    <div className="text-white font-medium">UX Project Manager</div>
+                    <div className="text-white font-medium">Lead Product Designer</div>
                   </div>
                   <div>
                     <div className="text-xs text-gray-500 uppercase tracking-wide mb-2">DURATION</div>

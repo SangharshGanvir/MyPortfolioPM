@@ -123,7 +123,7 @@ const AIGovernmentServicePlatform = () => {
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                   <div>
                     <div className="text-xs text-gray-500 uppercase tracking-wide mb-2">ROLE</div>
-                    <div className="text-white font-medium">UX Project Manager</div>
+                    <div className="text-white font-medium">Lead Product Designer</div>
                   </div>
                   <div>
                     <div className="text-xs text-gray-500 uppercase tracking-wide mb-2">DURATION</div>

@@ -15,7 +15,7 @@ const Home = () => {
           <div>
             <div className="inline-flex items-center gap-2 px-3 md:px-4 py-1.5 md:py-2 bg-primary/10 border border-primary/30 rounded-full mb-6 md:mb-8">
               <div className="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
-              <span className="text-xs md:text-sm text-primary font-medium uppercase tracking-wide">Available for New Projects</span>
+              <span className="text-xs md:text-sm text-primary font-medium uppercase tracking-wide">Open to New Opportunities</span>
             </div>
             
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 md:mb-6 leading-tight">

@@ -9,7 +9,7 @@ const About = () => {
         <FadeInSection>
           <h1 className="section-title">About Me</h1>
           <p className="section-subtitle text-lg md:text-xl lg:text-2xl mb-8 md:mb-12">
-          I'm a Sr. Product Designer focused on solving complex product challenges. Over the past 10+ years, I've worked across healthcare, fintech, and enterprise platforms—helping teams turn complicated systems into clear, usable digital experiences.
+          I'm a Sr. Product Designer focused on solving complex product challenges. Over the past 10+ years, I've worked across healthcare, HR tech, and enterprise AI platforms—helping teams turn complicated systems into clear, usable digital experiences.
           <br /><br />
           I enjoy working at the intersection of product strategy, user experience, and engineering to build solutions that are practical, scalable, and meaningful for real users.
           </p>
