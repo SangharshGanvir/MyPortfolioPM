@@ -93,7 +93,7 @@ export const projects = [
 ];
 
 // export const workCategories = ['All', 'FinTech', 'HealthTech', 'Strategy', 'Agile'];
-export const workCategories = ['All', 'FinTech', 'HealthTech'];
+export const workCategories = ['All', 'HealthTech', 'HR Tech'];
 
 export const featuredProjects = [
   // {
@@ -121,8 +121,8 @@ export const featuredProjects = [
   },
   {
     id: 2,
-    category: 'FinTech',
-    domain: 'FinTech · AI Platform',
+    category: 'HR Tech',
+    domain: 'HR Tech · AI Platform',
     title: 'TalentAI',
     description: 'Job seekers were spending hours scrolling irrelevant listings. We designed a skill-based matching system that surfaces the right roles faster, increasing application completion by 45%.',
     role: 'UX Strategy',
@@ -170,8 +170,8 @@ export const allWorks = [
   // },
   {
     id: 3,
-    category: 'FinTech',
-    domain: 'FinTech · AI Platform',
+    category: 'HR Tech',
+    domain: 'HR Tech · AI Platform',
     title: 'TalentAI',
     description: 'Job seekers were spending hours on irrelevant listings. We designed a skill-based matching system that surfaces the right roles faster.',
     role: 'UX Strategy',
