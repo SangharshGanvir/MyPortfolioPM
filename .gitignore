@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Résumé copy with phone numbers (see scripts/build-resume.mjs)
+design-assets/resume/private/
