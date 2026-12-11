@@ -10,7 +10,7 @@
 
     <!-- Apply the saved theme before first paint so light-theme visitors don't see a dark flash.
          If you edit this script, update its sha256 hash in the Content-Security-Policy in netlify.toml. -->
-    <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light-theme')}catch(e){}</script>
+    <script>try{var t=localStorage.getItem('theme');if(t==='light'||(t!=='dark'&&matchMedia('(prefers-color-scheme: light)').matches))document.documentElement.classList.add('light-theme')}catch(e){}</script>
     <!-- Primary Meta Tags -->
     <title>Sangharsh G Ganvir - Sr. Product Designer</title>
     <meta name="title" content="Sangharsh G Ganvir - Sr. Product Designer" />

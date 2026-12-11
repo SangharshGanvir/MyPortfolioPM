@@ -44,19 +44,19 @@ const Home = () => {
               <div>
                 <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">9+</div>
                 <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Years</div>
-                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">Designing for web and mobile</div>
+                <div className="text-[0.625rem] sm:text-xs text-gray-400 mt-1">Designing for web and mobile</div>
               </div>
               
               <div>
                 <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">50+</div>
                 <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Projects shipped</div>
-                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">ERP modules, websites and apps</div>
+                <div className="text-[0.625rem] sm:text-xs text-gray-400 mt-1">ERP modules, websites and apps</div>
               </div>
               
               <div>
                 <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">Enterprise</div>
                 <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Focus</div>
-                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">ERP, ecommerce and AI products</div>
+                <div className="text-[0.625rem] sm:text-xs text-gray-400 mt-1">ERP, ecommerce and AI products</div>
               </div>
             </div>
           </div>
@@ -81,7 +81,7 @@ const Home = () => {
                 </div>
                 <div>
                   <div className="font-semibold text-white text-xs md:text-sm">UI/UX Lead, Mastersoft ERP</div>
-                  <div className="text-[10px] md:text-xs text-gray-400 line-clamp-2">Nagpur, India · since 2022</div>
+                  <div className="text-[0.625rem] md:text-xs text-gray-400 line-clamp-2">Nagpur, India · since 2022</div>
                 </div>
               </div>
             </div>
@@ -136,7 +136,7 @@ const Home = () => {
               ].map((skill) => (
                 <div key={skill.title} className="card text-center">
                   <span className="text-xs md:text-sm font-medium block mb-1">{skill.title}</span>
-                  <span className="text-[10px] md:text-xs text-gray-500 leading-tight block">{skill.desc}</span>
+                  <span className="text-[0.625rem] md:text-xs text-gray-500 leading-tight block">{skill.desc}</span>
                 </div>
               ))}
               </div>
