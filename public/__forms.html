@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<!--
+  Netlify Forms registration file. Not linked from the site.
+
+  Netlify finds forms by reading the static HTML at deploy time. The real form
+  on /lets-talk is drawn by React, so Netlify can't see it; this copy tells
+  Netlify the form's name and fields. LetsTalk.jsx posts submissions here.
+
+  If you add, remove or rename a field in LetsTalk.jsx, change it here too,
+  or Netlify will silently drop that field from submissions.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>Forms</title>
+  </head>
+  <body>
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input name="bot-field" />
+      <input name="name" />
+      <input type="email" name="email" />
+      <input name="company" />
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>
