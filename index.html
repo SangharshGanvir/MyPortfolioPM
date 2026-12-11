@@ -7,6 +7,8 @@
     <link rel="manifest" href="/manifest.json" />
     <meta name="theme-color" content="#135bec" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google Search Console ownership check. Safe to be public; keep it or Search Console access is lost. -->
+    <meta name="google-site-verification" content="CKpMoQWC0BkS0nomPWL1kwkpkOYwv-HeeEuCeNdkRaQ" />
 
     <!-- Apply the saved theme before first paint so light-theme visitors don't see a dark flash.
          If you edit this script, update its sha256 hash in the Content-Security-Policy in netlify.toml. -->
@@ -23,7 +25,11 @@
     <meta property="og:url" content="https://sangharshganvir.netlify.app/" />
     <meta property="og:title" content="Sangharsh G Ganvir - Sr. Product Designer" />
     <meta property="og:description" content="Senior product designer in Nagpur, India, with 9+ years designing ERP systems, dashboards and mobile apps. Currently UI/UX Lead at Mastersoft ERP." />
-    <meta property="og:image" content="https://sangharshganvir.netlify.app/og-image.jpg" />
+    <!-- ?v= is a cache-buster: bump it whenever og-image.jpg changes, or LinkedIn and
+         others keep showing the old (or a missing) preview for days. -->
+    <meta property="og:image" content="https://sangharshganvir.netlify.app/og-image.jpg?v=2" />
+    <meta property="og:image:secure_url" content="https://sangharshganvir.netlify.app/og-image.jpg?v=2" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Sangharsh G Ganvir, Sr. Product Designer" />
@@ -33,7 +39,7 @@
     <meta property="twitter:url" content="https://sangharshganvir.netlify.app/" />
     <meta property="twitter:title" content="Sangharsh G Ganvir - Sr. Product Designer" />
     <meta property="twitter:description" content="Senior product designer in Nagpur, India, with 9+ years designing ERP systems, dashboards and mobile apps. Currently UI/UX Lead at Mastersoft ERP." />
-    <meta property="twitter:image" content="https://sangharshganvir.netlify.app/og-image.jpg" />
+    <meta property="twitter:image" content="https://sangharshganvir.netlify.app/og-image.jpg?v=2" />
     
     <!-- Structured Data -->
     <script type="application/ld+json">
