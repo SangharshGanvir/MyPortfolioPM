@@ -8,7 +8,7 @@ const NAME = 'Sangharsh G Ganvir';
 const PAGES = {
   '/': {
     title: `${NAME} - Sr. Product Designer`,
-    description: 'Senior product designer in Nagpur, India, with 9+ years designing ERP systems, dashboards and mobile apps. Currently UI/UX Lead at Mastersoft ERP.',
+    description: 'Senior product designer in Nagpur, India, with 9+ years designing ERP systems, dashboards and mobile apps. Currently Sr. Product Designer at Mastersoft ERP.',
   },
   '/work': {
     title: `Selected Work | ${NAME}`,
@@ -16,7 +16,7 @@ const PAGES = {
   },
   '/about': {
     title: `About | ${NAME}`,
-    description: 'Experience, education and working style of Sangharsh G Ganvir, UI/UX Lead at Mastersoft ERP with 9+ years in product design.',
+    description: 'Experience, education and working style of Sangharsh G Ganvir, Sr. Product Designer at Mastersoft ERP with 9+ years in product design.',
   },
   '/contact': {
     title: `How I Lead Projects | ${NAME}`,
