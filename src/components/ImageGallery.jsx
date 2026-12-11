@@ -42,10 +42,10 @@ const ImageGallery = ({ images, title, onClose }) => {
           e.stopPropagation();
           onClose?.();
         }}
-        className="absolute top-4 right-4 z-50 w-12 h-12 bg-dark-card/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-dark-card transition-colors"
+        className="absolute top-4 right-4 z-50 w-12 h-12 bg-neutral-900/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-neutral-800 transition-colors"
         aria-label="Close gallery"
       >
-        <X className="text-white" size={24} />
+        <X className="text-neutral-50" size={24} />
       </button>
 
           {/* Navigation Buttons */}
@@ -54,10 +54,10 @@ const ImageGallery = ({ images, title, onClose }) => {
               e.stopPropagation();
               goToPrevious();
             }}
-            className="absolute left-4 z-50 w-12 h-12 bg-dark-card/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-dark-card transition-colors"
+            className="absolute left-4 z-50 w-12 h-12 bg-neutral-900/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-neutral-800 transition-colors"
             aria-label="Previous image"
           >
-            <ChevronLeft className="text-white" size={24} />
+            <ChevronLeft className="text-neutral-50" size={24} />
           </button>
 
           <button
@@ -65,10 +65,10 @@ const ImageGallery = ({ images, title, onClose }) => {
               e.stopPropagation();
               goToNext();
             }}
-            className="absolute right-4 z-50 w-12 h-12 bg-dark-card/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-dark-card transition-colors"
+            className="absolute right-4 z-50 w-12 h-12 bg-neutral-900/80 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-neutral-800 transition-colors"
             aria-label="Next image"
           >
-            <ChevronRight className="text-white" size={24} />
+            <ChevronRight className="text-neutral-50" size={24} />
           </button>
 
           {/* Main Image */}
@@ -83,7 +83,7 @@ const ImageGallery = ({ images, title, onClose }) => {
             />
             {images[selectedIndex].label && (
               <div className="mt-4 text-center">
-                <p className="text-white text-lg font-medium">{images[selectedIndex].label}</p>
+                <p className="text-neutral-50 text-lg font-medium">{images[selectedIndex].label}</p>
               </div>
             )}
           </div>
@@ -121,8 +121,8 @@ const ImageGallery = ({ images, title, onClose }) => {
           </div>
 
       {/* Image Counter */}
-      <div className="absolute top-4 left-1/2 transform -translate-x-1/2 bg-dark-card/80 backdrop-blur-sm px-4 py-2 rounded-full">
-        <p className="text-white text-sm font-medium">
+      <div className="absolute top-4 left-1/2 transform -translate-x-1/2 bg-neutral-900/80 backdrop-blur-sm px-4 py-2 rounded-full">
+        <p className="text-neutral-50 text-sm font-medium">
           {selectedIndex + 1} / {images.length}
         </p>
       </div>

@@ -333,12 +333,14 @@ const AIJobMatchingPlatform = () => {
                 </h3>
                 
                 <div className="grid md:grid-cols-2 gap-8 items-center">
-                  {/* Left - Image Placeholder */}
-                  <div className="aspect-[4/3] bg-[#2d3748] rounded-lg overflow-hidden flex items-center justify-center">
+                  {/* Left - Persona summary */}
+                  <div className="aspect-[4/3] bg-primary/10 border border-primary/30 rounded-lg flex items-center justify-center">
                     <div className="text-center p-8">
-                      <Users className="text-gray-600 mx-auto mb-3" size={64} />
-                      <p className="text-gray-500 text-sm font-medium">Persona Image</p>
-                      <p className="text-gray-600 text-xs mt-1">Add career switcher photo</p>
+                      <div className="w-20 h-20 mx-auto mb-4 rounded-full bg-primary flex items-center justify-center">
+                        <Users className="text-white" size={36} aria-hidden="true" />
+                      </div>
+                      <p className="text-white text-lg font-semibold">The Career Switcher</p>
+                      <p className="text-gray-400 text-sm mt-1">Mid-career professional moving into a new field</p>
                     </div>
                   </div>
 
