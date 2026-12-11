@@ -11,10 +11,11 @@ const experience = [
     place: 'Nagpur',
     dates: 'Jan 2022 – Present',
     points: [
-      'Lead design for an ERP used by colleges and universities, across the Finance, Academic, Library, Hostel and Reporting modules.',
-      'Set the UX direction for the platform and redesigned the workflows people struggled with most.',
-      'Built the shared component library and design system used across our web and mobile products.',
-      'Work with product managers and developers to turn requirements into screens that can actually be built.',
+      'Own the design of an ERP used by 100+ institutions, across six modules: Academic, Examination, Finance, Hostel, Library and Reporting. Web and mobile.',
+      'Built our design system: 100+ reusable components that cut design-to-development handoff time by about 30%.',
+      'Run requirement workshops with client institutions, present the designs, and rework them based on what their staff tell us.',
+      'Mentor junior designers through design reviews and critique sessions.',
+      'Present to leadership, and build prototypes that help the sales team win and grow client accounts.',
     ],
   },
   {
@@ -23,8 +24,9 @@ const experience = [
     place: 'Nagpur',
     dates: 'Apr 2019 – Jan 2022',
     points: [
-      'Designed ecommerce platforms, company websites and mobile apps for clients.',
-      'Ran user research and turned it into journeys, wireframes and prototypes.',
+      'Designed 10+ enterprise and ecommerce products for web and mobile, from discovery through to handoff.',
+      'Was often the only designer, running several client projects at the same time.',
+      'Set up a wireframe-and-approval step early in each project, which cut down the rounds of revisions.',
     ],
   },
   {
@@ -33,16 +35,35 @@ const experience = [
     place: 'Pune',
     dates: 'Feb 2018 – Mar 2019',
     points: [
-      'Designed the web and mobile apps for a petrol pump ERP.',
-      'Reworked onboarding over several rounds of usability testing so new users could finish setup faster.',
+      'Designed a petrol pump ERP for web and mobile, used by field staff who weren\'t used to software.',
+      'Interviewed operators on-site, then redesigned onboarding so everyday tasks took less time.',
+      'Reworked the fuel dispensing, inventory and shift-report screens.',
+    ],
+  },
+  {
+    role: 'UI/UX Designer',
+    company: 'World Planet E-Solutions',
+    place: 'Nagpur',
+    dates: 'Aug 2017 – Feb 2018',
+    points: [
+      'Designed a consumer video-sharing app from scratch: brand, information architecture, personas and the main journeys.',
+      'Designed the feed, discovery, creator profiles and video player, and built an investor-ready prototype.',
+    ],
+  },
+  {
+    role: 'UI/UX & Graphic Designer',
+    company: 'Chintamani Infocepts',
+    place: 'Nagpur',
+    dates: 'Jan 2017 – Aug 2017',
+    points: [
+      'Designed the interface for an RFID asset-tracking platform, plus banners and marketing material for its launch.',
     ],
   },
 ];
 
 const education = [
-  { name: 'Bachelor of Computer Applications', school: 'Indira Gandhi Institute of Technology', year: '2021' },
-  { name: 'Diploma in 3D & 2D Animation', school: 'MSBTE', year: '2014' },
-  { name: 'Diploma in Computer Management & Technologies', school: 'MSBTE', year: '2012' },
+  { name: 'Bachelor of Computer Applications', school: 'Indira Gandhi Institute of Technology, Nagpur', year: '2021' },
+  { name: 'VFX Artist', school: 'Elixar VFX Studio', year: '2015' },
 ];
 
 const About = () => {
@@ -54,7 +75,7 @@ const About = () => {
           <p className="section-subtitle text-lg md:text-xl lg:text-2xl mb-8 md:mb-12">
             I'm Sangharsh, a product designer based in Nagpur, India. I've been designing software for over nine years, mostly the kind people use at work: ERP systems, admin dashboards and the mobile apps that go with them.
             <br /><br />
-            I started out in animation, moved into web design, and found that what I enjoy most is making complicated tools feel simple. I still write HTML and CSS when it helps a team move faster.
+            I started out in VFX and motion graphics, moved into UI design in 2017, and found that what I enjoy most is making complicated tools feel simple. The motion background still shows up in the prototypes and micro-interactions I build.
           </p>
         </FadeInSection>
 
@@ -97,13 +118,13 @@ const About = () => {
                 How I work with teams
               </h2>
               <p className="text-gray-400 leading-relaxed mb-4">
-                On an ERP, nobody owns the whole picture. Finance knows fees, the exam cell knows results, IT knows the database. A lot of my job is getting those people in a room and agreeing on how one workflow should run before we design it.
+                On an ERP, nobody owns the whole picture. At a college, finance knows fees, the exam cell knows results and IT knows the database. A lot of my job is running workshops with the institutions we build for, so those people agree on how a workflow should run before we design it.
               </p>
               <p className="text-gray-400 leading-relaxed mb-4">
                 With product managers, I push to agree on the problem before talking about features. With developers, I'd rather hear "that will take three weeks" early, while the design can still change.
               </p>
               <p className="text-gray-400 leading-relaxed">
-                I also review work from other designers on the team. I try to give feedback that explains the reasoning, not just the fix, so the next screen needs less of it.
+                I also mentor the junior designers on the team through regular design reviews. I try to explain the reasoning behind feedback, not just the fix, so the next screen needs less of it.
               </p>
             </div>
           </FadeInSection>
@@ -134,7 +155,7 @@ const About = () => {
                 <div className="card">
                   <h3 className="text-lg font-semibold mb-3">Keeping a big product consistent</h3>
                   <p className="text-gray-400 leading-relaxed">
-                    When five modules have been built by different people over several years, a shared component library is what makes them feel like one product.
+                    When six modules have been built by different people over several years, a shared component library is what makes them feel like one product.
                   </p>
                 </div>
 
@@ -153,9 +174,9 @@ const About = () => {
             <div className="card">
               <h2 className="text-xl md:text-2xl font-bold mb-4 flex items-center gap-3">
                 <GraduationCap className="text-primary" />
-                Education
+                Education & training
               </h2>
-              <ul className="space-y-3">
+              <ul className="space-y-3 mb-6">
                 {education.map((item) => (
                   <li key={item.name} className="flex flex-col sm:flex-row sm:justify-between gap-1">
                     <span>
@@ -166,6 +187,9 @@ const About = () => {
                   </li>
                 ))}
               </ul>
+              <p className="text-gray-400 text-sm">
+                <span className="text-white">Languages:</span> English, Hindi and Marathi
+              </p>
             </div>
           </FadeInSection>
 

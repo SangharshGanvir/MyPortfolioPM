@@ -4,16 +4,16 @@ import FadeInSection from '../components/FadeInSection';
 const Contact = () => {
   const skills = {
     software: [
-      'Figma', 'FigJam', 'Adobe XD', 'Photoshop', 'Illustrator',
+      'Figma', 'FigJam', 'Adobe XD', 'Photoshop', 'Illustrator', 'InDesign',
       'Miro', 'Notion', 'Jira', 'Confluence', 'Google Analytics',
       'HTML', 'CSS', 'JavaScript'
     ],
-    // Matches "Core Skills" on the résumé.
+    // Matches "Core Competencies" on the résumé.
     methodologies: [
-      'Product design strategy', 'UX strategy', 'Interaction design',
-      'Design systems', 'Information architecture', 'User flows',
-      'User research', 'Usability testing', 'Journey mapping', 'A/B testing',
-      'Stakeholder management', 'Agile development'
+      'Product design (web & mobile)', 'UX strategy', 'Design systems',
+      'User research', 'Usability testing', 'Interaction design', 'Prototyping',
+      'Wireframing', 'Information architecture', 'Motion & micro-interactions',
+      'Agile / Scrum', 'Stakeholder management', 'Mentoring', 'Pre-sales support'
     ]
   };
 
