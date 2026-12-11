@@ -8,19 +8,19 @@ const NAME = 'Sangharsh G Ganvir';
 const PAGES = {
   '/': {
     title: `${NAME} - Sr. Product Designer`,
-    description: 'Sr. Product Designer with 10+ years of experience bridging design vision and technical execution to build scalable enterprise products. Specializing in UX strategy, design systems, and complex digital solutions.',
+    description: 'Senior product designer in Nagpur, India, with 9+ years designing ERP systems, dashboards and mobile apps. Currently UI/UX Lead at Mastersoft ERP.',
   },
   '/work': {
     title: `Selected Work | ${NAME}`,
-    description: 'Product design case studies by Sangharsh G Ganvir: HealthTech and AI platforms, from research and UX strategy to design systems and measurable impact.',
+    description: 'Product design case studies by Sangharsh G Ganvir: NeuroCare AI for healthcare and TalentAI for hiring, from research to final screens.',
   },
   '/about': {
     title: `About | ${NAME}`,
-    description: 'Background, experience and design approach of Sangharsh G Ganvir, a Sr. Product Designer with 10+ years in enterprise product design and UX strategy.',
+    description: 'Experience, education and working style of Sangharsh G Ganvir, UI/UX Lead at Mastersoft ERP with 9+ years in product design.',
   },
   '/contact': {
     title: `How I Lead Projects | ${NAME}`,
-    description: 'How Sangharsh G Ganvir leads product design, from discovery and strategy to execution and delivery, plus the tools and methods behind the work.',
+    description: 'How Sangharsh G Ganvir runs a design project, the tools and methods behind it, and how to get in touch.',
   },
   '/lets-talk': {
     title: `Let's Talk | ${NAME}`,
@@ -32,11 +32,11 @@ const PAGES = {
   },
   '/projects/neurocare-ai': {
     title: `NeuroCare AI Case Study | ${NAME}`,
-    description: 'NeuroCare AI: a dual-sided healthcare platform with AI-driven health insights that reduced booking friction by 38%. Research, strategy, design system and outcomes.',
+    description: 'NeuroCare AI case study: a patient app and clinic dashboard, with AI flags for high-risk patients. Research, strategy, design system and projected impact.',
   },
   '/projects/ai-job-matching-platform': {
     title: `TalentAI Case Study | ${NAME}`,
-    description: 'TalentAI: a skill-based job matching platform that surfaces the right roles faster and increased application completion by 45%. Research, strategy, design and outcomes.',
+    description: 'TalentAI case study: skill-based job matching for candidates, plus a recruiter dashboard that explains every AI match. Research, design and projected impact.',
   },
 };
 

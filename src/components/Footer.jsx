@@ -16,7 +16,7 @@ const Footer = ({ isProjectPage = false }) => {
               Sr. Product Designer
             </p>
             <p className="text-xs text-gray-600 mt-0.5">
-              Designing thoughtful digital products for complex domains.
+              Based in Nagpur, India. Designing ERP and enterprise software.
             </p>
           </div>
           

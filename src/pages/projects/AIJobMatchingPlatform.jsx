@@ -570,8 +570,12 @@ const AIJobMatchingPlatform = () => {
           <div className="max-w-6xl mx-auto px-6 md:px-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-12">05. Projected Impact</h2>
 
+            <p className="text-gray-300 leading-relaxed mb-8 max-w-3xl">
+              These are targets from prototype testing, not post-launch numbers. They're the outcomes the design was built to move.
+            </p>
+
             {/* Metrics Card */}
-            <div className="bg-gradient-to-r from-primary/10 to-primary/5 border border-primary/20 rounded-lg p-8 md:p-12 mb-12">
+            <div className="bg-gradient-to-r from-primary/10 to-primary/5 border border-primary/20 rounded-lg p-8 md:p-12">
               <div className="grid md:grid-cols-3 gap-8 md:gap-12">
                 <div className="text-center">
                   <div className="text-5xl md:text-6xl font-bold text-white mb-3">+45%</div>
@@ -590,18 +594,6 @@ const AIJobMatchingPlatform = () => {
                   <p className="text-gray-300 font-medium">Recruiter Screening Effort</p>
                   <p className="text-gray-500 text-sm mt-1">Smarter shortlisting</p>
                 </div>
-              </div>
-            </div>
-
-            {/* Client Testimonial */}
-            <div>
-              <h3 className="text-lg font-bold mb-6">Client Testimonial</h3>
-              <div className="bg-dark-card border border-dark-border rounded-lg p-8">
-                <p className="text-gray-300 italic text-lg leading-relaxed mb-6">
-                  "This approach changes how candidates and recruiters engage with the hiring process. Instead of 
-                  relying on keyword matching, we can finally see real skill alignment and explain it clearly to users."
-                </p>
-                <p className="text-sm text-gray-500">— Head of Talent, HR Technology Firm</p>
               </div>
             </div>
           </div>
@@ -654,19 +646,19 @@ const AIJobMatchingPlatform = () => {
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
                   <span className="text-primary mt-1.5">•</span>
-                  <p className="text-gray-300 leading-relaxed">Showing users why a job was recommended — not just that it was — significantly increased trust in AI-generated matches and reduced drop-off on results pages.</p>
+                  <p className="text-gray-300 leading-relaxed">In testing, people trusted a match more when they could see why the job was suggested, not just that it was.</p>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-primary mt-1.5">•</span>
-                  <p className="text-gray-300 leading-relaxed">Collaborating with the data science team early helped us design match explanations that were both technically accurate and easy for non-technical users to understand.</p>
+                  <p className="text-gray-300 leading-relaxed">Working out early how a matching model would actually score candidates kept the explanations honest. It stopped me from designing reasons the system could never really give.</p>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-primary mt-1.5">•</span>
-                  <p className="text-gray-300 leading-relaxed">User testing revealed that job seekers preferred fewer, higher-quality recommendations over long lists — reducing visible matches actually improved engagement.</p>
+                  <p className="text-gray-300 leading-relaxed">Job seekers in testing preferred a short list of good matches to a long list of maybe-matches. Showing fewer results felt like better results.</p>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-primary mt-1.5">•</span>
-                  <p className="text-gray-300 leading-relaxed">Designing the skill gap visualization helped users see career growth opportunities, which shifted the product from a job board into a career planning tool.</p>
+                  <p className="text-gray-300 leading-relaxed">The skill-gap view showed people what they were missing and how to get there. That made the product feel less like a job board and more like a plan.</p>
                 </li>
               </ul>
             </div>

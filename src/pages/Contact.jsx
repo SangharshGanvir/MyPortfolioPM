@@ -1,38 +1,38 @@
-import { Download, Linkedin, Github, Mail, MessageSquare } from 'lucide-react';
+import { Download, Linkedin, Github, Mail } from 'lucide-react';
 import FadeInSection from '../components/FadeInSection';
 
 const Contact = () => {
   const skills = {
     software: [
-      'Figma', 'Adobe XD', 'Photoshop', 'Illustrator', 
-      'Jira', 'Confluence', 'Miro', 'Notion', 'Google Analytics'
+      'Figma', 'FigJam', 'Adobe XD', 'Photoshop', 'Illustrator',
+      'Miro', 'Notion', 'Jira', 'Confluence', 'Google Analytics',
+      'HTML', 'CSS', 'JavaScript'
     ],
+    // Matches "Core Skills" on the résumé.
     methodologies: [
-      'Agile / Scrum', 'Design Thinking', 'Lean UX', 
-      'OKRs', 'User Story Mapping', 'A/B Testing'
+      'Product design strategy', 'UX strategy', 'Interaction design',
+      'Design systems', 'Information architecture', 'User flows',
+      'User research', 'Usability testing', 'Journey mapping', 'A/B testing',
+      'Stakeholder management', 'Agile development'
     ]
   };
 
   const processSteps = [
     {
-      title: 'Discovery',
-      description: 'I begin by understanding business goals and real user problems through research, stakeholder interviews, and workflow analysis—defining the "why" before the "what."',
-      icon: '🔍'
+      title: 'Understand',
+      description: 'I talk to the people who will use the product and the people paying for it, and map how the work happens today. The brief usually shifts a little once we\'ve done this.'
     },
     {
-      title: 'Strategy',
-      description: 'Insights are translated into product roadmaps, MVPs, and measurable success metrics that balance user needs with business priorities.',
-      icon: '💡'
+      title: 'Decide',
+      description: 'We agree on what to fix first and how we\'ll know it worked. I\'d rather ship a smaller first version that\'s right than a big one that\'s vague.'
     },
     {
-      title: 'Execution',
-      description: 'I guide teams through iterative design and delivery, ensuring seamless collaboration between design and development while managing scope and quality.',
-      icon: '⚡'
+      title: 'Design',
+      description: 'Flows first, then wireframes, then final screens built from shared components. Developers see the work early, so nothing at handoff comes as a surprise.'
     },
     {
-      title: 'Delivery',
-      description: 'I oversee QA, coordinate launches, and gather post-launch feedback to inform future improvements and scalability.',
-      icon: '🚀'
+      title: 'Follow through',
+      description: 'I check the build against the designs, watch how people use it after release, and take what we learn into the next round.'
     }
   ];
 
@@ -42,17 +42,17 @@ const Contact = () => {
       <section className="gradient-section bg-dark-card border-b border-dark-border section-padding">
         <div className="container-custom">
           <FadeInSection>
-            <h1 className="section-title">How I Lead Projects</h1>
+            <h1 className="section-title">How I run a project</h1>
             <p className="section-subtitle">
-            Ensuring clarity, agility, and user-centric outcomes from day one.
+            The same four stages, whether it's one form or a whole module.
             </p>
           </FadeInSection>
 
           <FadeInSection delay={100}>
             <div className="grid md:grid-cols-2 gap-8">
             {processSteps.map((step, index) => (
-              <div key={index} className="card">
-                <div className="text-4xl mb-4">{step.icon}</div>
+              <div key={step.title} className="card">
+                <div className="text-3xl font-bold text-primary mb-4">{String(index + 1).padStart(2, '0')}</div>
                 <h3 className="text-2xl font-bold mb-4">{step.title}</h3>
                 <p className="text-gray-400 leading-relaxed">{step.description}</p>
               </div>
@@ -65,9 +65,9 @@ const Contact = () => {
       {/* Skills Section */}
       <section className="container-custom section-padding">
         <FadeInSection>
-          <h2 className="section-title">The Toolkit</h2>
+          <h2 className="section-title">Tools and methods</h2>
           <p className="section-subtitle">
-          A blend of technical proficiency and human-centric leadership.
+          What I use day to day.
           </p>
         </FadeInSection>
 
@@ -88,7 +88,7 @@ const Contact = () => {
           </div>
 
           <div>
-            <h3 className="text-2xl font-bold mb-6">Methodologies & Leadership</h3>
+            <h3 className="text-2xl font-bold mb-6">Methods</h3>
             <div className="flex flex-wrap gap-3">
               {skills.methodologies.map((skill) => (
                 <span 
@@ -109,9 +109,14 @@ const Contact = () => {
         <div className="container-custom">
           <div className="max-w-3xl mx-auto text-center">
             <FadeInSection>
-              <h2 className="heading-xl text-3xl md:text-4xl lg:text-5xl mb-12 md:mb-16">
-              Ready to optimize your product lifecycle?
+              <h2 className="heading-xl text-3xl md:text-4xl lg:text-5xl mb-4 md:mb-6">
+              Hiring, or have a product that's hard to use?
               </h2>
+              <p className="text-gray-400 text-lg mb-12 md:mb-16">
+                Email me at{' '}
+                <a href="mailto:sangharshganvir88@gmail.com" className="text-primary hover:underline">sangharshganvir88@gmail.com</a>
+                {' '}or message me on LinkedIn.
+              </p>
             </FadeInSection>
 
             <FadeInSection delay={100}>
@@ -134,23 +139,6 @@ const Contact = () => {
                 <Linkedin size={20} />
                 View LinkedIn Profile
               </a>
-              </div>
-            </FadeInSection>
-
-            <FadeInSection delay={200}>
-              <div className="card max-w-xl mx-auto">
-              <div className="flex items-start gap-4 text-left">
-                <MessageSquare className="text-primary flex-shrink-0 mt-1" size={24} />
-                <div>
-                  <p className="text-gray-300 italic mb-2">
-                    "Sangharsh transformed complex workflows into intuitive experiences. 
-                    A true leader in UX."
-                  </p>
-                  <p className="text-sm text-gray-500">
-                    — Product Director
-                  </p>
-                </div>
-              </div>
               </div>
             </FadeInSection>
 

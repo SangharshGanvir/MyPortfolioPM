@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 const BLUE = '#135bec';
 const NAME = 'Sangharsh G Ganvir';
 const TITLE = 'Sr. Product Designer';
-const TAGLINE = 'UX strategy · Design systems · Enterprise products';
+const TAGLINE = '9+ years · ERP systems, dashboards, mobile apps';
 const URL = 'sangharshganvir.netlify.app';
 const FONT = "Inter, 'Segoe UI', Arial, sans-serif";
 

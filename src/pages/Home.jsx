@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Briefcase, Layers, Users } from 'lucide-react';
+import { ArrowRight, Briefcase, Users } from 'lucide-react';
 import ProjectCard from '../components/ProjectCard';
 import FadeInSection from '../components/FadeInSection';
 import { featuredProjects } from '../data/projects';
@@ -23,7 +23,7 @@ const Home = () => {
             </h1>
             
             <p className="text-lg sm:text-xl md:text-2xl text-gray-300 mb-6 md:mb-8 leading-relaxed">
-              I turn complex product challenges into simple, scalable experiences — aligning user needs, business goals and technology so products are easy to use and realistic to ship.
+              I design software people use to get their work done. Since 2022 I've led UX for an ERP that colleges use to run their finance, academics, library and hostels. I like the messy parts: long forms, approval chains and screens packed with data.
             </p>
             
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 md:gap-4 mb-8 md:mb-12">
@@ -42,21 +42,21 @@ const Home = () => {
             
             <div className="grid grid-cols-3 gap-4 md:gap-6">
               <div>
-                <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">10+</div>
+                <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">9+</div>
                 <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Years</div>
-                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">Designing complex digital products</div>
+                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">Designing for web and mobile</div>
               </div>
               
               <div>
                 <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">50+</div>
                 <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Projects shipped</div>
-                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">Products, platforms & design systems</div>
+                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">ERP modules, websites and apps</div>
               </div>
               
               <div>
                 <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">Enterprise</div>
-                <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Work</div>
-                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">Healthcare, HR Tech & AI platforms</div>
+                <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Focus</div>
+                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">ERP, ecommerce and AI products</div>
               </div>
             </div>
           </div>
@@ -77,11 +77,11 @@ const Home = () => {
             <div className="absolute bottom-4 left-4 right-4 md:bottom-6 md:left-6 md:right-6 bg-dark-card/90 backdrop-blur-md border border-dark-border rounded-lg md:rounded-xl p-3 md:p-4">
               <div className="flex items-center gap-2 md:gap-3">
                 <div className="w-8 h-8 md:w-10 md:h-10 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
-                  <Layers className="text-white" size={16} />
+                  <Briefcase className="text-white" size={16} aria-hidden="true" />
                 </div>
                 <div>
-                  <div className="font-semibold text-white text-xs md:text-sm">UX Strategy & Design Systems</div>
-                  <div className="text-[10px] md:text-xs text-gray-400 line-clamp-2">Aligning design vision, business strategy, and scalable enterprise products.</div>
+                  <div className="font-semibold text-white text-xs md:text-sm">UI/UX Lead, Mastersoft ERP</div>
+                  <div className="text-[10px] md:text-xs text-gray-400 line-clamp-2">Nagpur, India · since 2022</div>
                 </div>
               </div>
             </div>
@@ -94,46 +94,45 @@ const Home = () => {
       <section className="gradient-section bg-dark-card border-y border-dark-border section-padding">
         <div className="container-custom">
           <FadeInSection>
-            <h2 className="heading-xl text-3xl md:text-4xl lg:text-5xl mb-4 md:mb-6">Design Leadership & Product Strategy</h2>
-            <p className="section-subtitle text-lg md:text-xl lg:text-2xl mb-8 md:mb-12">Aligning user experience, business goals, and technology to build scalable digital products.</p>
+            <h2 className="heading-xl text-3xl md:text-4xl lg:text-5xl mb-4 md:mb-6">What I bring to a team</h2>
+            <p className="section-subtitle text-lg md:text-xl lg:text-2xl mb-8 md:mb-12">Most of my work is on products with lots of rules, lots of data, and users who don't have time to learn a new screen.</p>
           </FadeInSection>
-          
+
           <FadeInSection delay={100}>
             <div className="grid md:grid-cols-2 gap-8 md:gap-12">
             <div>
               <h3 className="text-xl md:text-2xl font-bold mb-4 flex items-center gap-3">
                 <Briefcase className="text-primary" />
-                Methodology
+                I start with the workflow
               </h3>
               <p className="text-gray-400 leading-relaxed">
-                My work blends product thinking with human-centered design. I collaborate closely with product managers, engineers, and stakeholders to translate complex requirements into clear product direction and usable experiences.
+                Not the screen. Who does this task, how often, and what slows them down? In an ERP the same form can be filled in hundreds of times a day, so a small fix to one step adds up quickly.
               </p>
             </div>
-            
+
             <div>
               <h3 className="text-xl md:text-2xl font-bold mb-4 flex items-center gap-3">
                 <Users className="text-primary" />
-                Collaboration
+                I design with developers, not for them
               </h3>
               <p className="text-gray-400 leading-relaxed">
-                Strong products are built through collaboration. I create transparent workflows that help designers, engineers, and stakeholders stay aligned while moving quickly from ideas to validated solutions.
+                I write HTML, CSS and some JavaScript, so I have a fair idea of what's cheap to build and what isn't. I share rough work early and talk through trade-offs with engineers before anything is final.
               </p>
             </div>
             </div>
           </FadeInSection>
-          
+
           <FadeInSection delay={200}>
             <div className="mt-8 md:mt-12">
-              <h3 className="text-lg md:text-xl font-bold mb-6">Core Competencies</h3>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+              <h3 className="text-lg md:text-xl font-bold mb-6">Where I'm strongest</h3>
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
               {[
-                { title: 'Product & UX Strategy', desc: 'Define product direction by aligning user needs, business goals, and technical constraints.' },
-                { title: 'Stakeholder Alignment', desc: 'Facilitate alignment between product, engineering, and leadership teams.' },
-                { title: 'Product Roadmapping', desc: 'Plan and prioritize product initiatives that drive measurable outcomes.' },
-                { title: 'Design Systems Architecture', desc: 'Build scalable design systems that improve consistency and development speed.' },
-                { title: 'User Research & Insights', desc: 'Use qualitative and quantitative research to inform product decisions.' },
-                { title: 'Data-Driven Product Design', desc: 'Leverage analytics and product metrics to continuously improve experiences.' },
-                { title: 'Design Team Leadership', desc: 'Mentor designers and guide teams toward impactful solutions.' },
+                { title: 'UX strategy', desc: 'Deciding what to fix first, and why, before anyone opens Figma.' },
+                { title: 'Complex workflows', desc: 'Breaking big ERP modules into flows people can follow with little or no training.' },
+                { title: 'Design systems', desc: 'Shared components that keep web and mobile consistent and make handoff faster.' },
+                { title: 'Research & testing', desc: 'Interviews, journey maps and quick usability tests before anything gets built.' },
+                { title: 'Working with stakeholders', desc: 'Turning business requirements into something designers and developers can act on.' },
+                { title: 'Prototyping', desc: 'Clickable Figma prototypes, or HTML and CSS when a real browser will tell us more.' },
               ].map((skill) => (
                 <div key={skill.title} className="card text-center">
                   <span className="text-xs md:text-sm font-medium block mb-1">{skill.title}</span>
@@ -153,40 +152,40 @@ const Home = () => {
       <section className="container-custom section-padding">
         <FadeInSection>
           <h2 className="heading-xl text-3xl md:text-4xl lg:text-5xl mb-4 md:mb-6">How I Work</h2>
-          <p className="section-subtitle text-lg md:text-xl lg:text-2xl mb-8 md:mb-12">A practical approach to solving product problems through collaboration, experimentation, and continuous learning.</p>
+          <p className="section-subtitle text-lg md:text-xl lg:text-2xl mb-8 md:mb-12">Roughly how a project goes when I'm on it.</p>
         </FadeInSection>
-        
+
         <FadeInSection delay={100}>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
           <div className="card">
             <div className="text-3xl font-bold text-primary mb-4">01</div>
-            <h3 className="text-lg font-bold mb-3">Understand the Problem</h3>
+            <h3 className="text-lg font-bold mb-3">Watch the work first</h3>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Before designing screens, I focus on understanding the real problem. This includes stakeholder discussions, reviewing product data, and observing how users currently complete tasks.
+              Before I draw anything, I want to see how people do the task today: the spreadsheet open on the side, the note stuck to the monitor, the step everyone skips. That's usually where the real problem is.
             </p>
           </div>
 
           <div className="card">
             <div className="text-3xl font-bold text-primary mb-4">02</div>
-            <h3 className="text-lg font-bold mb-3">Start Simple</h3>
+            <h3 className="text-lg font-bold mb-3">Sketch rough, test early</h3>
             <p className="text-gray-400 text-sm leading-relaxed">
-              I begin with simple ideas and validate them early. Quick sketches and low-fidelity prototypes help teams explore direction before investing in polished design.
+              Low-fidelity flows are cheap to throw away. I'd rather find out a flow is wrong in a ten-minute test than after two sprints of development.
             </p>
           </div>
 
           <div className="card">
             <div className="text-3xl font-bold text-primary mb-4">03</div>
-            <h3 className="text-lg font-bold mb-3">Design with Constraints</h3>
+            <h3 className="text-lg font-bold mb-3">Design inside the limits</h3>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Every product operates within real constraints. I work closely with engineering and product teams to find solutions that balance usability, business goals, and technical feasibility.
+              Old data models, tight deadlines, legacy screens nobody wants to touch. I'd rather work those into the design with engineering early than run into them at handoff.
             </p>
           </div>
 
           <div className="card">
             <div className="text-3xl font-bold text-primary mb-4">04</div>
-            <h3 className="text-lg font-bold mb-3">Iterate with Feedback</h3>
+            <h3 className="text-lg font-bold mb-3">Ship, then look again</h3>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Design improves through iteration. I use feedback from users, teams, and product metrics to refine solutions and continuously improve the experience.
+              After release I read the support tickets, talk to the people using it and go back in. A screen is rarely right the first time.
             </p>
           </div>
           </div>
@@ -202,7 +201,7 @@ const Home = () => {
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-8 md:mb-12 gap-4">
             <div>
               <h2 className="heading-xl text-3xl md:text-4xl lg:text-5xl mb-2 md:mb-4">Featured Projects</h2>
-              <p className="body-text text-base md:text-xl">Selected product design projects focused on solving complex problems and delivering measurable outcomes.</p>
+              <p className="body-text text-base md:text-xl">Two in-depth case studies on AI products in healthcare and hiring. My ERP work at Mastersoft isn't public, but I'm happy to walk you through it on a call.</p>
             </div>
           
           <Link 

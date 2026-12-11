@@ -3,8 +3,20 @@
 @tailwind utilities;
 
 @layer base {
+  /* Default border colour for elements that use `border` without a colour
+     class. Read from a variable so the light theme can change it without a
+     `html.light-theme *` rule, which would outrank utilities such as
+     border-transparent and border-primary. */
+  :root {
+    --border-default: #2a2a2a;
+  }
+
+  html.light-theme {
+    --border-default: #e5e7eb;
+  }
+
   * {
-    @apply border-dark-border;
+    border-color: var(--border-default);
   }
   
   body {
@@ -38,14 +50,6 @@
   html.light-theme body {
     background-color: #ffffff;
     color: #111827;
-  }
-
-  /* Default border colour for elements that use `border` without a colour
-     class. :where() keeps specificity at zero so utilities still win. */
-  :where(html.light-theme) *,
-  :where(html.light-theme) ::before,
-  :where(html.light-theme) ::after {
-    border-color: #e5e7eb;
   }
 
   /* Surfaces */
