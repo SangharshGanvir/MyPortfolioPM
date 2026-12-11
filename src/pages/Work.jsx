@@ -6,8 +6,11 @@ import { allWorks, workCategories } from '../data/projects';
 const Work = () => {
   const [activeCategory, setActiveCategory] = useState('All');
   
-  const filteredProjects = activeCategory === 'All' 
-    ? allWorks 
+  // A filter over two or three projects is just noise; it appears once there is enough work to sort.
+  const showFilter = allWorks.length >= 4;
+
+  const filteredProjects = activeCategory === 'All'
+    ? allWorks
     : allWorks.filter(project => project.category === activeCategory);
 
   return (
@@ -18,13 +21,14 @@ const Work = () => {
             Selected Work
           </h1>
           <p className="section-subtitle text-lg md:text-xl lg:text-2xl max-w-4xl">
-          A curated selection of enterprise and product design projects focused on usability, 
-          scalability, and measurable business impact.
+          Two detailed case studies, from research through to final screens. My day-to-day ERP work
+          isn't public, but I'm glad to walk you through it.
           </p>
         </div>
       </FadeInSection>
 
       {/* Category Filter */}
+      {showFilter && (
       <FadeInSection delay={100}>
         <div className="mb-8 md:mb-12">
         <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-6">Filter by Category</h2>
@@ -45,6 +49,7 @@ const Work = () => {
         </div>
         </div>
       </FadeInSection>
+      )}
 
       {/* Projects Grid */}
       <FadeInSection delay={200}>

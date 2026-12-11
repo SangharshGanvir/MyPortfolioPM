@@ -44,13 +44,7 @@ const ProjectCard = ({ project }) => {
 
         {project.impact && (
           <p className="text-xs text-gray-500">
-            <span className="text-gray-400 font-medium">Impact:</span> {project.impact}
-          </p>
-        )}
-        
-        {project.metric && !project.impact && (
-          <p className="text-sm text-gray-500 italic">
-            {project.metric}
+            <span className="text-gray-400 font-medium">{project.impactLabel || 'Impact'}:</span> {project.impact}
           </p>
         )}
         
