@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import ProjectCard from '../components/ProjectCard';
 import FadeInSection from '../components/FadeInSection';
 import { allWorks, earlierWork, workCategories } from '../data/projects';
@@ -70,14 +72,20 @@ const Work = () => {
       <FadeInSection>
         <div className="mt-16 md:mt-24">
           <h2 className="text-2xl md:text-3xl font-bold mb-2">Earlier work</h2>
-          <p className="text-gray-400 mb-8">Before Mastersoft. No case studies for these, but happy to talk about them.</p>
-          <div className="grid md:grid-cols-3 gap-6">
+          <p className="text-gray-400 mb-8">Where I worked before Mastersoft, newest first. Happy to talk about any of it.</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {earlierWork.map((item) => (
               <div key={item.company} className="card">
                 <p className="text-xs text-primary font-medium uppercase tracking-wider mb-2">{item.years}</p>
                 <h3 className="text-lg font-bold">{item.company}</h3>
                 <p className="text-xs text-gray-500 mb-3">{item.role}</p>
                 <p className="text-gray-400 text-sm leading-relaxed">{item.text}</p>
+                {item.link && (
+                  <Link to={item.link} className="mt-4 inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline">
+                    Read the case study
+                    <ArrowRight size={16} aria-hidden="true" />
+                  </Link>
+                )}
               </div>
             ))}
           </div>
