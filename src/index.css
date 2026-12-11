@@ -240,19 +240,19 @@
 
   /* Typography Hierarchy */
   .heading-xl {
-    font-size: 36px;
+    font-size: 2.25rem;
     font-weight: 700;
     letter-spacing: -0.02em;
   }
 
   .body-text {
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.7;
     color: rgba(255, 255, 255, 0.8);
   }
 
   .card-title {
-    font-size: 18px;
+    font-size: 1.125rem;
     font-weight: 600;
   }
 
@@ -276,5 +276,36 @@
 @layer utilities {
   .max-w-6xl {
     max-width: 100rem;
+  }
+}
+
+/* Visitors who ask their device for less motion (vestibular disorders, migraines,
+   or just preference) get the same site without movement: content appears in
+   place, nothing pulses, zooms or lifts, and scrolling jumps instead of gliding.
+   Colour and opacity changes still happen, just instantly. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+
+  .fade-in-section {
+    opacity: 1;
+    transform: none;
+  }
+
+  .card:hover,
+  .group:hover .group-hover\:scale-105,
+  .group:hover .group-hover\:scale-110 {
+    transform: none;
   }
 }

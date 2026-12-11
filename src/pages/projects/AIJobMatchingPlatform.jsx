@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, LayoutDashboard, Brain, Search, Lightbulb, Palette, TrendingUp, BookOpen, Clock, XCircle, Users, Target, AlertCircle, ExternalLink } from 'lucide-react';
 import ImagePreview from '../../components/ImagePreview';
+import { prefersReducedMotion } from '../../utils/motion';
 
 // Case-study sections, in page order (used by the sidebar and scroll tracking).
 const sections = [
@@ -67,7 +68,7 @@ const AIJobMatchingPlatform = () => {
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      element.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
       setActiveSection(sectionId);
     }
   };
