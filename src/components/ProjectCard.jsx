@@ -24,10 +24,10 @@ const ProjectCard = ({ project }) => {
       
       <div className="space-y-3">
         {project.domain && (
-          <span className="text-[10px] md:text-xs text-primary/80 font-medium uppercase tracking-wider">{project.domain}</span>
+          <span className="text-[10px] md:text-xs text-primary font-medium uppercase tracking-wider">{project.domain}</span>
         )}
         {!project.domain && (
-          <span className="text-[10px] md:text-xs text-primary/80 font-medium uppercase tracking-wider">{project.category}</span>
+          <span className="text-[10px] md:text-xs text-primary font-medium uppercase tracking-wider">{project.category}</span>
         )}
         
         <h3 className="text-xl font-bold group-hover:text-primary transition-colors">

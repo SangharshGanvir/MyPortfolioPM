@@ -216,7 +216,8 @@ const Home = () => {
         </FadeInSection>
         
         <FadeInSection delay={100}>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+          {/* Three columns only once there are enough projects to fill them */}
+          <div className={`grid sm:grid-cols-2 gap-6 md:gap-8 ${featuredProjects.length >= 3 ? 'lg:grid-cols-3' : ''}`}>
           {featuredProjects.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
