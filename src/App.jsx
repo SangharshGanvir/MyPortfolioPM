@@ -11,6 +11,9 @@ const LetsTalk = lazy(() => import('./pages/LetsTalk'));
 const Games = lazy(() => import('./pages/Games'));
 const AIJobMatchingPlatform = lazy(() => import('./pages/projects/AIJobMatchingPlatform'));
 const NeuroCareAI = lazy(() => import('./pages/projects/NeuroCareAI'));
+const MastersoftErp = lazy(() => import('./pages/projects/MastersoftErp'));
+const ErpDesignSystem = lazy(() => import('./pages/projects/ErpDesignSystem'));
+const PetrolPumpErp = lazy(() => import('./pages/projects/PetrolPumpErp'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 // const SmartHealthcareAccessPlatform = lazy(() => import('./pages/projects/SmartHealthcareAccessPlatform'));
 // const AIGovernmentServicePlatform = lazy(() => import('./pages/projects/AIGovernmentServicePlatform'));
@@ -41,6 +44,9 @@ function App() {
           <Route path="projects/ai-job-matching-platform" element={<AIJobMatchingPlatform />} />
           {/* <Route path="projects/ai-government-service-platform" element={<AIGovernmentServicePlatform />} /> */}
           <Route path="projects/neurocare-ai" element={<NeuroCareAI />} />
+          <Route path="projects/mastersoft-erp" element={<MastersoftErp />} />
+          <Route path="projects/erp-design-system" element={<ErpDesignSystem />} />
+          <Route path="projects/petrol-pump-erp" element={<PetrolPumpErp />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
