@@ -80,7 +80,7 @@ const Home = () => {
                   <Briefcase className="text-white" size={16} aria-hidden="true" />
                 </div>
                 <div>
-                  <div className="font-semibold text-white text-xs md:text-sm">UI/UX Lead, Mastersoft ERP</div>
+                  <div className="font-semibold text-white text-xs md:text-sm">Sr. Product Designer, Mastersoft ERP</div>
                   <div className="text-[0.625rem] md:text-xs text-gray-400 line-clamp-2">Nagpur, India · since 2022</div>
                 </div>
               </div>

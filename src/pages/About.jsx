@@ -6,7 +6,7 @@ import FadeInSection from '../components/FadeInSection';
 // Keep the two in sync when either changes.
 const experience = [
   {
-    role: 'UI/UX Lead',
+    role: 'Sr. Product Designer',
     company: 'Mastersoft ERP Solutions',
     place: 'Nagpur',
     dates: 'Jan 2022 – Present',
