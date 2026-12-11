@@ -23,7 +23,7 @@ const Home = () => {
             </h1>
             
             <p className="text-lg sm:text-xl md:text-2xl text-gray-300 mb-6 md:mb-8 leading-relaxed">
-              I design software people use to get their work done. Since 2022 I've led UX for an ERP that colleges use to run their finance, academics, library and hostels. I like the messy parts: long forms, approval chains and screens packed with data.
+              I design software people use to get their work done. Since 2022 I've led design for an ERP that 100+ institutions use to run their academics, exams, finance, hostels and library. I like the messy parts: long forms, approval chains and screens packed with data.
             </p>
             
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 md:gap-4 mb-8 md:mb-12">
@@ -48,15 +48,15 @@ const Home = () => {
               </div>
               
               <div>
-                <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">50+</div>
-                <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Projects shipped</div>
-                <div className="text-[0.625rem] sm:text-xs text-gray-400 mt-1">ERP modules, websites and apps</div>
+                <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">100+</div>
+                <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Institutions</div>
+                <div className="text-[0.625rem] sm:text-xs text-gray-400 mt-1">Use the ERP I design</div>
               </div>
-              
+
               <div>
-                <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">Enterprise</div>
-                <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Focus</div>
-                <div className="text-[0.625rem] sm:text-xs text-gray-400 mt-1">ERP, ecommerce and AI products</div>
+                <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">30%</div>
+                <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Faster handoff</div>
+                <div className="text-[0.625rem] sm:text-xs text-gray-400 mt-1">From a 100+ component design system</div>
               </div>
             </div>
           </div>
@@ -129,10 +129,10 @@ const Home = () => {
               {[
                 { title: 'UX strategy', desc: 'Deciding what to fix first, and why, before anyone opens Figma.' },
                 { title: 'Complex workflows', desc: 'Breaking big ERP modules into flows people can follow with little or no training.' },
-                { title: 'Design systems', desc: 'Shared components that keep web and mobile consistent and make handoff faster.' },
-                { title: 'Research & testing', desc: 'Interviews, journey maps and quick usability tests before anything gets built.' },
-                { title: 'Working with stakeholders', desc: 'Turning business requirements into something designers and developers can act on.' },
-                { title: 'Prototyping', desc: 'Clickable Figma prototypes, or HTML and CSS when a real browser will tell us more.' },
+                { title: 'Design systems', desc: 'Shared components that keep web and mobile consistent. At Mastersoft, 100+ of them cut handoff time by about 30%.' },
+                { title: 'Research & testing', desc: 'Interviews, on-site visits and quick usability tests before anything gets built.' },
+                { title: 'Working with stakeholders', desc: 'Requirement workshops with clients, and design reviews with leadership.' },
+                { title: 'Prototyping & motion', desc: 'High-fidelity prototypes and micro-interactions, so people see how it moves, not just how it looks.' },
               ].map((skill) => (
                 <div key={skill.title} className="card text-center">
                   <span className="text-xs md:text-sm font-medium block mb-1">{skill.title}</span>

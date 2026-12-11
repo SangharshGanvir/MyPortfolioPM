@@ -105,7 +105,8 @@ const LetsTalk = () => {
                 <div>
                   <h3 className="font-semibold text-white mb-2">Are you available?</h3>
                   <p className="text-gray-400 text-sm">
-                    I'm open to new roles, and to the occasional consulting project.
+                    Yes. I'm open to roles anywhere in India, on-site or hybrid, and can join once my notice
+                    period is over. I also take on the occasional consulting project.
                   </p>
                 </div>
               </div>
