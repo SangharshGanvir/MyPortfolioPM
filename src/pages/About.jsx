@@ -9,7 +9,7 @@ const About = () => {
         <FadeInSection>
           <h1 className="section-title">About Me</h1>
           <p className="section-subtitle text-lg md:text-xl lg:text-2xl mb-8 md:mb-12">
-          I'm a Sr. Product Designer focused on solving complex product challenges. Over the past 9+ years, I've worked across healthcare, fintech, and enterprise platforms—helping teams turn complicated systems into clear, usable digital experiences.
+          I'm a Sr. Product Designer focused on solving complex product challenges. Over the past 10+ years, I've worked across healthcare, fintech, and enterprise platforms—helping teams turn complicated systems into clear, usable digital experiences.
           <br /><br />
           I enjoy working at the intersection of product strategy, user experience, and engineering to build solutions that are practical, scalable, and meaningful for real users.
           </p>
@@ -26,7 +26,7 @@ const About = () => {
               My goal is to help teams design products that are both useful for people and practical for businesses to build. I focus on simplifying complex systems and aligning user needs with business goals.
             </p>
             <p className="text-gray-400 leading-relaxed mb-4">
-              With over nine years of experience, I've led product design initiatives across enterprise platforms, analytics systems, and mobile applications. My work often involves translating complex requirements into clear product direction and guiding teams from early ideas to shipped solutions.
+              With over ten years of experience, I've led product design initiatives across enterprise platforms, analytics systems, and mobile applications. My work often involves translating complex requirements into clear product direction and guiding teams from early ideas to shipped solutions.
             </p>
             <p className="text-gray-400 leading-relaxed">
               I believe great products emerge when design, engineering, and product strategy work together from the start.

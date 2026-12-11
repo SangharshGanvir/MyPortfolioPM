@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Briefcase, Award, Users } from 'lucide-react';
+import { ArrowRight, Briefcase, Layers, Users } from 'lucide-react';
 import ProjectCard from '../components/ProjectCard';
 import FadeInSection from '../components/FadeInSection';
 import { featuredProjects } from '../data/projects';
@@ -23,7 +23,7 @@ const Home = () => {
             </h1>
             
             <p className="text-lg sm:text-xl md:text-2xl text-gray-300 mb-6 md:mb-8 leading-relaxed">
-              I help teams turn complex product challenges into simple, scalable digital experiences. My work focuses on aligning user needs, business goals, and technology to deliver products that people can actually use and teams can successfully ship.
+              I turn complex product challenges into simple, scalable experiences — aligning user needs, business goals and technology so products are easy to use and realistic to ship.
             </p>
             
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 md:gap-4 mb-8 md:mb-12">
@@ -42,21 +42,21 @@ const Home = () => {
             
             <div className="grid grid-cols-3 gap-4 md:gap-6">
               <div>
-                <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">9+</div>
+                <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">10+</div>
                 <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Years</div>
-                <div className="text-[10px] sm:text-xs text-gray-500 mt-1">Designing complex digital products</div>
+                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">Designing complex digital products</div>
               </div>
               
               <div>
                 <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">50+</div>
-                <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Deliveries</div>
-                <div className="text-[10px] sm:text-xs text-gray-500 mt-1">Products, platforms & design systems</div>
+                <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Projects shipped</div>
+                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">Products, platforms & design systems</div>
               </div>
               
               <div>
                 <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1">Enterprise</div>
                 <div className="text-xs sm:text-sm text-gray-400 uppercase tracking-wide">Work</div>
-                <div className="text-[10px] sm:text-xs text-gray-500 mt-1">Healthcare, FinTech & AI platforms</div>
+                <div className="text-[10px] sm:text-xs text-gray-400 mt-1">Healthcare, HR Tech & AI platforms</div>
               </div>
             </div>
           </div>
@@ -73,14 +73,14 @@ const Home = () => {
               />
             </div>
             
-            {/* Certification Badge */}
+            {/* Focus badge */}
             <div className="absolute bottom-4 left-4 right-4 md:bottom-6 md:left-6 md:right-6 bg-dark-card/90 backdrop-blur-md border border-dark-border rounded-lg md:rounded-xl p-3 md:p-4">
               <div className="flex items-center gap-2 md:gap-3">
                 <div className="w-8 h-8 md:w-10 md:h-10 bg-primary rounded-lg flex items-center justify-center flex-shrink-0">
-                  <Award className="text-white" size={16} />
+                  <Layers className="text-white" size={16} />
                 </div>
                 <div>
-                  <div className="font-semibold text-white text-xs md:text-sm">Product & UX Strategist</div>
+                  <div className="font-semibold text-white text-xs md:text-sm">UX Strategy & Design Systems</div>
                   <div className="text-[10px] md:text-xs text-gray-400 line-clamp-2">Aligning design vision, business strategy, and scalable enterprise products.</div>
                 </div>
               </div>

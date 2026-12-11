@@ -8,7 +8,7 @@ const NAME = 'Sangharsh G Ganvir';
 const PAGES = {
   '/': {
     title: `${NAME} - Sr. Product Designer`,
-    description: 'Sr. Product Designer with 9+ years of experience bridging design vision and technical execution to build scalable enterprise products. Specializing in UX strategy, design systems, and complex digital solutions.',
+    description: 'Sr. Product Designer with 10+ years of experience bridging design vision and technical execution to build scalable enterprise products. Specializing in UX strategy, design systems, and complex digital solutions.',
   },
   '/work': {
     title: `Selected Work | ${NAME}`,
@@ -16,7 +16,7 @@ const PAGES = {
   },
   '/about': {
     title: `About | ${NAME}`,
-    description: 'Background, experience and design approach of Sangharsh G Ganvir, a Sr. Product Designer with 9+ years in enterprise product design and UX strategy.',
+    description: 'Background, experience and design approach of Sangharsh G Ganvir, a Sr. Product Designer with 10+ years in enterprise product design and UX strategy.',
   },
   '/contact': {
     title: `How I Lead Projects | ${NAME}`,
