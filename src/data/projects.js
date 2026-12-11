@@ -76,13 +76,20 @@ export const allWorks = [
   { id: 5, ...talentAI },
 ];
 
-// Older work without a case study, listed on the Work page.
+// Work before Mastersoft, newest first, listed on the Work page. \link\ points to a case study when there is one.
 export const earlierWork = [
   {
     company: 'Alkurn Technologies',
     years: '2019 – 2022',
     role: 'UI/UX & Web Designer',
     text: '10+ enterprise and e-commerce products for web and mobile, often as the only designer. I introduced a wireframe-and-approval step that cut revision rounds.',
+  },
+  {
+    company: 'Skytech Hub',
+    years: '2018 – 2019',
+    role: 'UI/UX Designer',
+    text: 'A petrol pump ERP for web and mobile, used by field operators with little experience of software. On-site research led to a redesigned onboarding flow.',
+    link: '/projects/petrol-pump-erp',
   },
   {
     company: 'World Planet E-Solutions',
