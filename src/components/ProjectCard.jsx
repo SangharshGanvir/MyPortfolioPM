@@ -3,12 +3,18 @@ import { ArrowRight } from 'lucide-react';
 import { thumbOf } from '../utils/images';
 
 const ProjectCard = ({ project }) => {
+  const Cover = project.cover;
   return (
     <Link 
       to={project.link} 
       className="group card cursor-pointer overflow-hidden"
     >
       <div className="image-wrapper aspect-video mb-4">
+        {Cover ? (
+          <div className="h-full w-full group-hover:scale-105 transition-transform duration-500">
+            <Cover />
+          </div>
+        ) : (
         <img 
           src={thumbOf(project.image)}
           // High-density screens get the full-size image; others keep the 640px thumbnail.
@@ -20,6 +26,7 @@ const ProjectCard = ({ project }) => {
           decoding="async"
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
         />
+        )}
       </div>
       
       <div className="space-y-3">

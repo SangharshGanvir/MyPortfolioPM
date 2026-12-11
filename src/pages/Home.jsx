@@ -201,7 +201,7 @@ const Home = () => {
           <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-8 md:mb-12 gap-4">
             <div>
               <h2 className="heading-xl text-3xl md:text-4xl lg:text-5xl mb-2 md:mb-4">Featured Projects</h2>
-              <p className="body-text text-base md:text-xl">Two in-depth case studies on AI products in healthcare and hiring. My ERP work at Mastersoft isn't public, but I'm happy to walk you through it on a call.</p>
+              <p className="body-text text-base md:text-xl">The ERP I design at Mastersoft, the design system behind it, and an AI healthcare concept. The ERP screens are redrawn because of an NDA; I'm happy to show the real work on a call.</p>
             </div>
           
           <Link 

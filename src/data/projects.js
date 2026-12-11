@@ -1,4 +1,40 @@
-export const workCategories = ['All', 'HealthTech', 'HR Tech'];
+import { ErpCover, DesignSystemCover, PetrolCover } from '../components/caseStudy/Illustrations';
+
+export const workCategories = ['All', 'ERP & Enterprise', 'HealthTech', 'HR Tech'];
+
+// ERP work is under NDA: these cards use a drawn cover (\cover\) instead of a screenshot.
+const mastersoftErp = {
+  category: 'ERP & Enterprise',
+  domain: 'EdTech · Enterprise ERP',
+  title: 'Mastersoft ERP',
+  description: 'I lead design for an ERP that 100+ educational institutions use to run academics, exams, finance, hostels and library, on web and mobile.',
+  role: 'Sr. Product Designer',
+  impact: 'Used by 100+ institutions across 6 modules.',
+  cover: ErpCover,
+  link: '/projects/mastersoft-erp',
+};
+
+const erpDesignSystem = {
+  category: 'ERP & Enterprise',
+  domain: 'Design System · Enterprise ERP',
+  title: 'ERP Design System',
+  description: 'A library of 100+ reusable components that keeps six ERP modules consistent, with handoff guidelines that cut rework in the build.',
+  role: 'Sr. Product Designer',
+  impact: '30% faster design-to-development handoff.',
+  cover: DesignSystemCover,
+  link: '/projects/erp-design-system',
+};
+
+const petrolPumpErp = {
+  category: 'ERP & Enterprise',
+  domain: 'Energy & Retail · ERP',
+  title: 'Petrol Pump ERP',
+  description: 'Web and mobile apps for petrol pump operators with little experience of software. I did on-site research and redesigned onboarding, dispensing, inventory and shift reporting.',
+  role: 'UI/UX Designer',
+  impact: 'Redesigned onboarding cut task completion time.',
+  cover: PetrolCover,
+  link: '/projects/petrol-pump-erp',
+};
 
 // Both case studies report projected results (from prototype testing), not
 // post-launch numbers, so cards label them that way via `impactLabel`.
@@ -27,11 +63,37 @@ const talentAI = {
 };
 
 export const featuredProjects = [
-  { id: 1, ...neuroCare },
-  { id: 2, ...talentAI },
+  { id: 1, ...mastersoftErp },
+  { id: 2, ...erpDesignSystem },
+  { id: 3, ...neuroCare },
 ];
 
 export const allWorks = [
-  { id: 1, ...neuroCare },
-  { id: 2, ...talentAI },
+  { id: 1, ...mastersoftErp },
+  { id: 2, ...erpDesignSystem },
+  { id: 3, ...petrolPumpErp },
+  { id: 4, ...neuroCare },
+  { id: 5, ...talentAI },
+];
+
+// Older work without a case study, listed on the Work page.
+export const earlierWork = [
+  {
+    company: 'Alkurn Technologies',
+    years: '2019 – 2022',
+    role: 'UI/UX & Web Designer',
+    text: '10+ enterprise and e-commerce products for web and mobile, often as the only designer. I introduced a wireframe-and-approval step that cut revision rounds.',
+  },
+  {
+    company: 'World Planet E-Solutions',
+    years: '2017 – 2018',
+    role: 'UI/UX Designer',
+    text: 'A consumer video-sharing app, from brand identity and personas to the feed, creator profiles and video player. It ended in an investor-ready prototype.',
+  },
+  {
+    company: 'Chintamani Infocepts',
+    years: '2017',
+    role: 'UI/UX & Graphic Designer',
+    text: 'The UI for an RFID-based asset tracking platform, plus banners and marketing assets for its launch.',
+  },
 ];

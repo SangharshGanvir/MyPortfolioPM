@@ -1,0 +1,135 @@
+import { Link } from 'react-router-dom';
+import { LayoutDashboard, Layers, UserCheck, Workflow, Monitor, TrendingUp, Users, MessageSquare, Component, GraduationCap, Presentation } from 'lucide-react';
+import CaseStudyLayout, { Prose, CardGrid, Steps, Results, Figure } from '../../components/caseStudy/CaseStudyLayout';
+import { ErpCover, ModuleMap, ErpListScreen } from '../../components/caseStudy/Illustrations';
+
+// Facts on this page come from the résumé. Screens are redrawn: the product is under NDA.
+const sections = [
+  { id: 'overview', label: 'Overview', icon: LayoutDashboard },
+  {
+    id: 'product',
+    label: 'The product',
+    icon: Layers,
+    title: 'Six modules, one product',
+    content: (
+      <>
+        <Prose>
+          <p>
+            Mastersoft's ERP runs the day-to-day work of more than 100 educational institutions. It has six
+            core modules: Academic, Examination, Finance, Hostel, Library and Reporting. Thousands of people
+            use it every day, on the web and on mobile.
+          </p>
+          <p>
+            Each module has its own forms, approval steps and reports. The design job is to make all of
+            them feel like one product, so someone who knows one module can find their way around the next.
+          </p>
+        </Prose>
+        <Figure caption="The six modules share one design system. Redrawn for this page.">
+          <ModuleMap />
+        </Figure>
+      </>
+    ),
+  },
+  {
+    id: 'role',
+    label: 'My role',
+    icon: UserCheck,
+    tinted: true,
+    title: 'What I do',
+    content: (
+      <CardGrid
+        items={[
+          { icon: Layers, title: 'Design across all six modules', text: 'End-to-end UI/UX for web and mobile, from the first requirement to the screens developers build.' },
+          { icon: MessageSquare, title: 'Main design contact for clients', text: 'I run requirement workshops with institutions, present solutions to them, and change the design based on what they tell me.' },
+          { icon: Component, title: 'The design system', text: 'I built the shared library of 100+ components that every module now uses.' },
+          { icon: GraduationCap, title: 'Mentoring', text: 'I mentor junior designers through critique sessions, design reviews and UX workshops.' },
+          { icon: Presentation, title: 'Leadership and pre-sales', text: 'I present designs in C-suite reviews and build prototypes for pre-sales, to win new clients and expand existing contracts.' },
+          { icon: Users, title: 'Working in sprints', text: 'I work in Agile/Scrum sprints with product and engineering, so design and development stay in step.' },
+        ]}
+      />
+    ),
+  },
+  {
+    id: 'process',
+    label: 'How I work',
+    icon: Workflow,
+    title: 'How a feature gets designed',
+    content: (
+      <Steps
+        items={[
+          { title: 'Workshop', text: 'Sit down with the institution to understand what they need and how they work today.' },
+          { title: 'Flows and wireframes', text: 'Map the steps and approvals, then sketch the screens.' },
+          { title: 'Prototype', text: 'Build a high-fidelity prototype with real interactions, so stakeholders can review and approve it quickly.' },
+          { title: 'Build in sprints', text: 'Hand over annotated designs built from the design system, and stay close to development.' },
+          { title: 'Listen and adjust', text: 'Take feedback from clients and the people using it, and iterate.' },
+        ]}
+      />
+    ),
+  },
+  {
+    id: 'screens',
+    label: 'Screens',
+    icon: Monitor,
+    tinted: true,
+    title: 'The kind of screens I design',
+    content: (
+      <>
+        <Prose>
+          <p>
+            Most of the ERP is long forms, approval chains and screens packed with data. The work is
+            making those clear: what needs attention, what happens next, and who has to act on it.
+          </p>
+        </Prose>
+        <Figure caption="A simplified list screen of the kind found across the modules. Redrawn for this page: no real data or client screens are shown.">
+          <ErpListScreen />
+        </Figure>
+      </>
+    ),
+  },
+  {
+    id: 'results',
+    label: 'Results',
+    icon: TrendingUp,
+    title: 'Results',
+    content: (
+      <>
+        <Results
+          items={[
+            { value: '100+', label: 'Institutions', note: 'use the ERP' },
+            { value: '6', label: 'Core modules', note: 'web and mobile' },
+            { value: '100+', label: 'Components', note: 'in the shared design system' },
+            { value: '30%', label: 'Faster handoff', note: 'from design to development' },
+          ]}
+        />
+        <p className="mt-8 text-gray-300 leading-relaxed max-w-3xl">
+          The design system is the part I'm proudest of.{' '}
+          <Link to="/projects/erp-design-system" className="text-primary hover:underline">Read how it was built</Link>.
+        </p>
+      </>
+    ),
+  },
+];
+
+const MastersoftErp = () => (
+  <CaseStudyLayout
+    eyebrow="Case study · Mastersoft ERP · 2022 – present"
+    title="Mastersoft ERP"
+    intro="I lead design for an ERP that more than 100 educational institutions use to run their academics, exams, finance, hostels and library."
+    facts={[
+      { label: 'Role', value: 'Sr. Product Designer' },
+      { label: 'Timeline', value: 'Jan 2022 – present' },
+      { label: 'Platforms', value: 'Web and mobile' },
+      { label: 'Works with', value: 'Product, engineering, clients' },
+    ]}
+    heroVisual={<div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl"><ErpCover /></div>}
+    ndaNote="This product is under NDA, so the screens here are redrawn and simplified. I'm happy to walk you through the real work on a call."
+    sections={sections}
+    closing={{
+      title: 'Want to see the real screens?',
+      text: "I can't publish them, but I can walk you through the ERP work on a call: the problems, the trade-offs and how it turned out.",
+      next: { to: '/projects/erp-design-system', label: 'Next: the design system' },
+    }}
+  />
+);
+
+export default MastersoftErp;

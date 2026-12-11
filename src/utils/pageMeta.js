@@ -12,7 +12,7 @@ const PAGES = {
   },
   '/work': {
     title: `Selected Work | ${NAME}`,
-    description: 'Product design case studies by Sangharsh G Ganvir: NeuroCare AI for healthcare and TalentAI for hiring, from research to final screens.',
+    description: 'Product design case studies by Sangharsh G Ganvir: the Mastersoft ERP and its design system, a petrol pump ERP, and AI products for healthcare and hiring.',
   },
   '/about': {
     title: `About | ${NAME}`,
@@ -33,6 +33,18 @@ const PAGES = {
   '/projects/neurocare-ai': {
     title: `NeuroCare AI Case Study | ${NAME}`,
     description: 'NeuroCare AI case study: a patient app and clinic dashboard, with AI flags for high-risk patients. Research, strategy, design system and projected impact.',
+  },
+  '/projects/mastersoft-erp': {
+    title: `Mastersoft ERP Case Study | ${NAME}`,
+    description: 'How Sangharsh G Ganvir leads design for an ERP used by 100+ educational institutions: six modules, web and mobile, client workshops and a shared design system.',
+  },
+  '/projects/erp-design-system': {
+    title: `ERP Design System Case Study | ${NAME}`,
+    description: 'A 100+ component design system for a six-module ERP, with handoff guidelines that cut design-to-development handoff time by about 30%.',
+  },
+  '/projects/petrol-pump-erp': {
+    title: `Petrol Pump ERP Case Study | ${NAME}`,
+    description: 'Web and mobile apps for petrol pump operators, shaped by on-site research: dispensing, inventory, shift reporting and a redesigned onboarding flow.',
   },
   '/projects/ai-job-matching-platform': {
     title: `TalentAI Case Study | ${NAME}`,

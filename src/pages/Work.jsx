@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import ProjectCard from '../components/ProjectCard';
 import FadeInSection from '../components/FadeInSection';
-import { allWorks, workCategories } from '../data/projects';
+import { allWorks, earlierWork, workCategories } from '../data/projects';
 
 const Work = () => {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -21,8 +21,8 @@ const Work = () => {
             Selected Work
           </h1>
           <p className="section-subtitle text-lg md:text-xl lg:text-2xl max-w-4xl">
-          Two detailed case studies, from research through to final screens. My day-to-day ERP work
-          isn't public, but I'm glad to walk you through it.
+          ERP and enterprise work from my jobs, plus two AI product concepts. The ERP work is under NDA,
+          so those screens are redrawn; I'm glad to walk you through the real thing on a call.
           </p>
         </div>
       </FadeInSection>
@@ -65,6 +65,24 @@ const Work = () => {
           <p className="text-gray-400 text-lg">No projects found in this category.</p>
         </div>
       )}
+
+      {/* Earlier work: no case studies, just what it was */}
+      <FadeInSection>
+        <div className="mt-16 md:mt-24">
+          <h2 className="text-2xl md:text-3xl font-bold mb-2">Earlier work</h2>
+          <p className="text-gray-400 mb-8">Before Mastersoft. No case studies for these, but happy to talk about them.</p>
+          <div className="grid md:grid-cols-3 gap-6">
+            {earlierWork.map((item) => (
+              <div key={item.company} className="card">
+                <p className="text-xs text-primary font-medium uppercase tracking-wider mb-2">{item.years}</p>
+                <h3 className="text-lg font-bold">{item.company}</h3>
+                <p className="text-xs text-gray-500 mb-3">{item.role}</p>
+                <p className="text-gray-400 text-sm leading-relaxed">{item.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </FadeInSection>
     </div>
   );
 };
