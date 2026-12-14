@@ -1,8 +1,8 @@
-import { ErpCover, DesignSystemCover, PetrolCover } from '../components/caseStudy/Illustrations';
+import { DesignSystemCover, PetrolCover } from '../components/caseStudy/Illustrations';
 
 export const workCategories = ['All', 'ERP & Enterprise', 'HealthTech', 'HR Tech'];
 
-// ERP work is under NDA: these cards use a drawn cover (\cover\) instead of a screenshot.
+// ERP work is under NDA: cards show redrawn screens or a drawn cover (\cover\), never client screens.
 const mastersoftErp = {
   category: 'ERP & Enterprise',
   domain: 'EdTech · Enterprise ERP',
@@ -10,7 +10,7 @@ const mastersoftErp = {
   description: 'I lead design for an ERP that 100+ educational institutions use to run academics, exams, finance, hostels and library, on web and mobile.',
   role: 'Sr. Product Designer',
   impact: 'Used by 100+ institutions across 6 modules.',
-  cover: ErpCover,
+  image: '/erp-redrawn/01-dashboard.webp',
   link: '/projects/mastersoft-erp',
 };
 
