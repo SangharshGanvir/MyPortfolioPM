@@ -1,6 +1,12 @@
 import { LayoutDashboard, AlertCircle, Search, PenTool, TrendingUp, Fuel, Package, ClipboardList } from 'lucide-react';
 import CaseStudyLayout, { Prose, CardGrid, Figure } from '../../components/caseStudy/CaseStudyLayout';
-import { PetrolCover, PetrolSketch } from '../../components/caseStudy/Illustrations';
+import { PetrolCover } from '../../components/caseStudy/Illustrations';
+
+const phones = [
+  { src: '/erp-redrawn/petrol-01-home.webp', alt: 'Wireframe: phone home with dispensing, inventory and shift report' },
+  { src: '/erp-redrawn/petrol-02-new-sale.webp', alt: 'Wireframe: recording a fuel sale on a phone' },
+  { src: '/erp-redrawn/petrol-03-close-shift.webp', alt: 'Wireframe: closing a shift on a phone' },
+];
 
 // Facts on this page come from the résumé (Skytech Hub, 2018–19). The sketch is a
 // wireframe of what the app covered, not the original screens.
@@ -53,8 +59,21 @@ const sections = [
             { icon: ClipboardList, title: 'Shift reporting', text: 'Reporting at the end of each shift.' },
           ]}
         />
-        <Figure caption="Wireframe-style sketch of the three workflows across devices. Not the original design.">
-          <PetrolSketch />
+        <Figure caption="Wireframe sketches of the three workflows on phone and tablet, redrawn for this page. Not the original design.">
+          <div className="grid grid-cols-3 gap-4 md:gap-8 max-w-3xl">
+            {phones.map((p) => (
+              <img key={p.src} src={p.src} alt={p.alt} width={780} height={1688} loading="lazy" decoding="async" className="w-full h-auto rounded-2xl border border-dark-border bg-white" />
+            ))}
+          </div>
+          <img
+            src="/erp-redrawn/petrol-04-inventory-tablet.webp"
+            alt="Wireframe: tank levels and deliveries on a tablet"
+            width={1600}
+            height={1200}
+            loading="lazy"
+            decoding="async"
+            className="mt-8 w-full max-w-3xl h-auto rounded-2xl border border-dark-border bg-white"
+          />
         </Figure>
       </>
     ),

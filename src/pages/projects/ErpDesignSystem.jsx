@@ -1,6 +1,15 @@
 import { LayoutDashboard, HelpCircle, Boxes, FileCode2, RefreshCw, TrendingUp } from 'lucide-react';
 import CaseStudyLayout, { Prose, Results, Figure } from '../../components/caseStudy/CaseStudyLayout';
 import { DesignSystemCover, ComponentShowcase, HandoffSpec } from '../../components/caseStudy/Illustrations';
+import ImagePreview from '../../components/ImagePreview';
+
+// Redrawn in Figma for the portfolio: a generic library and screens built from it.
+const librarySheets = [
+  { src: '/erp-redrawn/07-foundations.webp', alt: 'Redrawn foundations: colour, type, spacing and radius', label: 'Foundations' },
+  { src: '/erp-redrawn/06-components.webp', alt: 'Redrawn components with variants: buttons, badges, fields, table, steps', label: 'Components' },
+  { src: '/erp-redrawn/03-new-admission-form.webp', alt: 'A form screen built only from the library', label: 'Built from it: a form' },
+  { src: '/erp-redrawn/04-approval-detail.webp', alt: 'An approval screen built only from the library', label: 'Built from it: an approval' },
+];
 
 // Facts on this page come from the résumé. Components are redrawn: the library is under NDA.
 const sections = [
@@ -42,6 +51,11 @@ const sections = [
         <Figure caption="A sample of the kinds of components in the library. Redrawn for this page; the production library is under NDA.">
           <ComponentShowcase />
         </Figure>
+        <div className="mt-10">
+          <h3 className="text-lg font-bold mb-2">The redrawn library in Figma</h3>
+          <p className="text-gray-400 text-sm mb-4">Variables, text styles and components with variants, and screens built only from them.</p>
+          <ImagePreview images={librarySheets} title="Redrawn design system" />
+        </div>
       </>
     ),
   },

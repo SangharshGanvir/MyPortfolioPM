@@ -1,7 +1,17 @@
 import { Link } from 'react-router-dom';
 import { LayoutDashboard, Layers, UserCheck, Workflow, Monitor, TrendingUp, Users, MessageSquare, Component, GraduationCap, Presentation } from 'lucide-react';
 import CaseStudyLayout, { Prose, CardGrid, Steps, Results, Figure } from '../../components/caseStudy/CaseStudyLayout';
-import { ErpCover, ModuleMap, ErpListScreen } from '../../components/caseStudy/Illustrations';
+import { ModuleMap } from '../../components/caseStudy/Illustrations';
+import ImagePreview from '../../components/ImagePreview';
+
+// Generic sample screens redrawn in Figma for the portfolio (design-assets/erp-redrawn).
+const erpScreens = [
+  { src: '/erp-redrawn/01-dashboard.webp', alt: 'Redrawn ERP dashboard with approvals, fee collection and exam figures', label: 'Dashboard' },
+  { src: '/erp-redrawn/02-requests-list.webp', alt: 'Redrawn requests list with filters and a detail panel', label: 'Requests list' },
+  { src: '/erp-redrawn/03-new-admission-form.webp', alt: 'Redrawn admission form split into four steps', label: 'Form split into steps' },
+  { src: '/erp-redrawn/04-approval-detail.webp', alt: 'Redrawn approval detail showing the approval chain', label: 'Approval chain' },
+  { src: '/erp-redrawn/05-mobile-approvals.webp', alt: 'Redrawn mobile approvals screen', label: 'Mobile approvals' },
+];
 
 // Facts on this page come from the résumé. Screens are redrawn: the product is under NDA.
 const sections = [
@@ -80,9 +90,21 @@ const sections = [
             making those clear: what needs attention, what happens next, and who has to act on it.
           </p>
         </Prose>
-        <Figure caption="A simplified list screen of the kind found across the modules. Redrawn for this page: no real data or client screens are shown.">
-          <ErpListScreen />
+        <Figure caption="A requests list with a detail panel. Redrawn in Figma for this page: generic sample screens with made-up data, not client screens.">
+          <img
+            src="/erp-redrawn/02-requests-list.webp"
+            alt="Redrawn requests list with filters, a status column and a detail panel with Approve and Return actions"
+            width={1600}
+            height={1000}
+            loading="lazy"
+            decoding="async"
+            className="w-full h-auto rounded-xl border border-dark-border shadow-2xl"
+          />
         </Figure>
+        <div className="mt-10">
+          <h3 className="text-lg font-bold mb-4">More redrawn screens</h3>
+          <ImagePreview images={erpScreens} title="Redrawn ERP screens" />
+        </div>
       </>
     ),
   },
@@ -121,7 +143,18 @@ const MastersoftErp = () => (
       { label: 'Platforms', value: 'Web and mobile' },
       { label: 'Works with', value: 'Product, engineering, clients' },
     ]}
-    heroVisual={<div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl"><ErpCover /></div>}
+    heroVisual={
+      <div className="aspect-[16/10] rounded-2xl overflow-hidden shadow-2xl border border-dark-border">
+        <img
+          src="/erp-redrawn/01-dashboard.webp"
+          alt="Redrawn ERP dashboard with approvals, fee collection and exam figures"
+          width={1600}
+          height={1000}
+          fetchPriority="high"
+          className="w-full h-full object-cover object-left-top"
+        />
+      </div>
+    }
     ndaNote="This product is under NDA, so the screens here are redrawn and simplified. I'm happy to walk you through the real work on a call."
     sections={sections}
     closing={{

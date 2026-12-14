@@ -15,11 +15,14 @@ const OUT = 'public';
 const FULL_WIDTH = 1600;
 const THUMB_WIDTH = 640;
 const force = process.argv.includes('--force');
+// Kept out of public/: unedited originals and the résumé source (with its private folder).
+const SKIP_DIRS = new Set(['originals', 'resume']);
 
 const walk = (dir) =>
   readdirSync(dir).flatMap((name) => {
     const path = join(dir, name);
-    return statSync(path).isDirectory() ? walk(path) : [path];
+    if (!statSync(path).isDirectory()) return [path];
+    return SKIP_DIRS.has(name) ? [] : walk(path);
   });
 
 const isNewer = (out, src) => !force && existsSync(out) && statSync(out).mtimeMs >= statSync(src).mtimeMs;
