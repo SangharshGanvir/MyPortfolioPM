@@ -36,11 +36,11 @@ const PAGES = {
   },
   '/projects/mastersoft-erp': {
     title: `Mastersoft ERP Case Study | ${NAME}`,
-    description: 'How Sangharsh G Ganvir leads design for an ERP used by 100+ educational institutions: six modules, web and mobile, client workshops and a shared design system.',
+    description: 'How Sangharsh G Ganvir leads design for an ERP used by 100+ educational institutions: six modules, portals for students, applicants and alumni, white-label theming, accessibility and a shared design system.',
   },
   '/projects/erp-design-system': {
     title: `ERP Design System Case Study | ${NAME}`,
-    description: 'A 100+ component design system for a six-module ERP, with handoff guidelines that cut design-to-development handoff time by about 30%.',
+    description: 'A 100+ component design system for a six-module ERP, with handoff guidelines that cut handoff time by about 30%, and an audit of the code behind it.',
   },
   '/projects/petrol-pump-erp': {
     title: `Petrol Pump ERP Case Study | ${NAME}`,
