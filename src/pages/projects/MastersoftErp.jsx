@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { LayoutDashboard, Layers, UserCheck, Workflow, Monitor, TrendingUp, Users, MessageSquare, Component, GraduationCap, Presentation, DoorOpen, Building2, ClipboardList, KeyRound, ShoppingBag, Palette, Accessibility } from 'lucide-react';
+import { LayoutDashboard, Layers, UserCheck, Workflow, Monitor, TrendingUp, Users, MessageSquare, Component, GraduationCap, Presentation, DoorOpen, Building2, ClipboardList, KeyRound, ShoppingBag, Palette, Accessibility, Settings2, ListOrdered, Save, Upload } from 'lucide-react';
 import CaseStudyLayout, { Prose, CardGrid, Steps, Results, Figure } from '../../components/caseStudy/CaseStudyLayout';
 import { ModuleMap } from '../../components/caseStudy/Illustrations';
 import ImagePreview from '../../components/ImagePreview';
@@ -147,10 +147,65 @@ const sections = [
     ),
   },
   {
+    id: 'admission',
+    label: 'Admission',
+    icon: ClipboardList,
+    tinted: true,
+    title: 'A closer look: online admission',
+    content: (
+      <>
+        <Prose>
+          <p>
+            Admission is when a university meets thousands of applicants at once. At one university with more
+            than 50,000 students, the old application was a single long page, and it was hard to use. It also
+            didn't cover everything the university needed: its rules change every academic year and from one
+            session to the next, and the form couldn't keep up. About 40% of applications were started and
+            never finished.
+          </p>
+          <p>
+            Staff felt it too. They had to keep an eye on every step while it was happening and sort out
+            problems on the spot.
+          </p>
+        </Prose>
+        <h3 className="text-lg font-bold mt-10 mb-4">What I changed</h3>
+        <CardGrid
+          columns="md:grid-cols-2"
+          items={[
+            { icon: Settings2, title: 'Forms the university sets up', text: 'The university configures its own fields and rules for each academic year and session, instead of living with one fixed form.' },
+            { icon: ListOrdered, title: 'Four steps, not one long page', text: 'The application is split into four short steps, so each screen asks for less at once.' },
+            { icon: Save, title: 'Save and come back', text: 'Applicants can stop partway and pick up where they left off, instead of starting again.' },
+            { icon: Upload, title: 'Documents in the form', text: 'Applicants upload their documents as part of the application.' },
+          ]}
+        />
+        <Figure caption="The admission form in four steps, with progress saved as you go. Redrawn in Figma for this page, with made-up data.">
+          <img
+            src="/erp-redrawn/03-new-admission-form.webp"
+            alt="Redrawn admission form on step 2 of 4, Academic details, with a Save as draft link and one field flagged as required"
+            width={1600}
+            height={1000}
+            loading="lazy"
+            decoding="async"
+            className="w-full h-auto rounded-xl border border-dark-border shadow-2xl"
+          />
+        </Figure>
+        <h3 className="text-lg font-bold mt-10 mb-4">What happened</h3>
+        <Results
+          items={[
+            { value: '12%', label: 'Unfinished applications', note: 'down from about 40%' },
+            { value: 'Under 5', label: 'Minutes per student', note: 'down from 15 to 20' },
+          ]}
+        />
+        <p className="mt-8 text-gray-300 leading-relaxed max-w-3xl">
+          Problems no longer have to be handled live, in the middle of admissions. When something does need
+          help, it comes in as a support ticket.
+        </p>
+      </>
+    ),
+  },
+  {
     id: 'results',
     label: 'Results',
     icon: TrendingUp,
-    tinted: true,
     title: 'Results',
     content: (
       <>
