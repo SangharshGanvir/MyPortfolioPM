@@ -7,9 +7,9 @@ const mastersoftErp = {
   category: 'ERP & Enterprise',
   domain: 'EdTech · Enterprise ERP',
   title: 'Mastersoft ERP',
-  description: 'I lead design for a white-label ERP that 100+ educational institutions use, from the staff back office to the portals for students, applicants and alumni.',
+  description: 'I lead design for a multi-tenant ERP used by 100+ institutions in India, the Philippines and the US, from the staff back office to the portals for students, applicants and alumni.',
   role: 'Sr. Product Designer',
-  impact: 'Used by 100+ institutions across 6 modules.',
+  impact: 'Used by 100+ institutions in 3 countries.',
   image: '/erp-redrawn/01-dashboard.webp',
   link: '/projects/mastersoft-erp',
 };

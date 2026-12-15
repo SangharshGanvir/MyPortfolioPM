@@ -25,9 +25,10 @@ const sections = [
       <>
         <Prose>
           <p>
-            Mastersoft's ERP runs the day-to-day work of more than 100 educational institutions. It has six
-            core modules: Academic, Examination, Finance, Hostel, Library and Reporting. Thousands of people
-            use it every day, on the web and on mobile.
+            Mastersoft's ERP runs the day-to-day work of more than 100 educational institutions in India, the
+            Philippines and the US, including one university with more than 50,000 students. It has six core
+            modules: Academic, Examination, Finance, Hostel, Library and Reporting. Thousands of people use it
+            every day, on the web and on mobile.
           </p>
           <p>
             Each module has its own forms, approval steps and reports. The design job is to make all of
@@ -55,8 +56,9 @@ const sections = [
             later. Each one has its own users, its own jobs to do and its own idea of what "done" looks like.
           </p>
           <p>
-            The whole suite is white-label. Every institution brings its own logo and colour, and the product
-            has to look right in all of them, so nothing can depend on one fixed brand colour.
+            The whole suite is multi-tenant and white-label: one product serves every institution, and each
+            brings its own logo, colour and setup. A university in the Philippines and a college in India use the
+            same screens, so nothing can depend on one fixed brand colour or one country's way of doing things.
           </p>
         </Prose>
         <div className="mt-10">
@@ -155,8 +157,8 @@ const sections = [
         <Results
           items={[
             { value: '100+', label: 'Institutions', note: 'use the ERP' },
-            { value: '6', label: 'Core modules', note: 'web and mobile' },
-            { value: '100+', label: 'Components', note: 'in the shared design system' },
+            { value: '3', label: 'Countries', note: 'India, Philippines, US' },
+            { value: '50,000+', label: 'Students', note: 'at the largest university' },
             { value: '30%', label: 'Faster handoff', note: 'from design to development' },
           ]}
         />
@@ -173,12 +175,12 @@ const MastersoftErp = () => (
   <CaseStudyLayout
     eyebrow="Case study · Mastersoft ERP · 2022 – present"
     title="Mastersoft ERP"
-    intro="I lead design for an ERP that more than 100 educational institutions use to run their academics, exams, finance, hostels and library."
+    intro="I lead design for a multi-tenant ERP that more than 100 educational institutions in India, the Philippines and the US use to run their academics, exams, finance, hostels and library."
     facts={[
       { label: 'Role', value: 'Sr. Product Designer' },
       { label: 'Timeline', value: 'Jan 2022 – present' },
       { label: 'Platforms', value: 'Web and mobile' },
-      { label: 'Works with', value: 'Product, engineering, clients' },
+      { label: 'Markets', value: 'India, Philippines, US' },
     ]}
     heroVisual={
       <div className="aspect-[16/10] rounded-2xl overflow-hidden shadow-2xl border border-dark-border">

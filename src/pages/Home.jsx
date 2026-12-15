@@ -23,7 +23,7 @@ const Home = () => {
             </h1>
             
             <p className="text-lg sm:text-xl md:text-2xl text-gray-300 mb-6 md:mb-8 leading-relaxed">
-              I design software people use to get their work done. Since 2022 I've led design for an ERP that 100+ institutions use to run their academics, exams, finance, hostels and library. I like the messy parts: long forms, approval chains and screens packed with data.
+              I design software people use to get their work done. Since 2022 I've led design for an ERP that 100+ institutions in India, the Philippines and the US use to run their academics, exams, finance, hostels and library. I like the messy parts: long forms, approval chains and screens packed with data.
             </p>
             
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 md:gap-4 mb-8 md:mb-12">

@@ -11,7 +11,7 @@ const experience = [
     place: 'Nagpur',
     dates: 'Jan 2022 – Present',
     points: [
-      'Own the design of an ERP used by 100+ institutions, across six modules: Academic, Examination, Finance, Hostel, Library and Reporting. Web and mobile.',
+      'Own the design of a multi-tenant ERP used by 100+ institutions in India, the Philippines and the US, across six modules: Academic, Examination, Finance, Hostel, Library and Reporting. Web and mobile.',
       'Built our design system: 100+ reusable components that cut design-to-development handoff time by about 30%.',
       "Designed the white-label theming and user settings (text size, light and dark mode, right-to-left) across the ERP's portals, and brought the student portal to WCAG 2.2 AA.",
       'Audited the front-end code of every portal against the design system, and proposed one shared set of design tokens to bring colour, type, spacing and accessibility in line.',
