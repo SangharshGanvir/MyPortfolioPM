@@ -26,7 +26,7 @@ const sections = [
         <Prose>
           <p>
             Mastersoft's ERP runs the day-to-day work of more than 100 educational institutions in India, the
-            Philippines and the US, including universities with more than 50,000 students. It has six core
+            Philippines and the US, including one university with more than 50,000 students. It has six core
             modules: Academic, Examination, Finance, Hostel, Library and Reporting. Thousands of people use it
             every day, on the web and on mobile.
           </p>
@@ -158,7 +158,7 @@ const sections = [
           items={[
             { value: '100+', label: 'Institutions', note: 'use the ERP' },
             { value: '3', label: 'Countries', note: 'India, Philippines, US' },
-            { value: '50,000+', label: 'Students', note: 'at the largest universities' },
+            { value: '50,000+', label: 'Students', note: 'at the largest university' },
             { value: '30%', label: 'Faster handoff', note: 'from design to development' },
           ]}
         />
