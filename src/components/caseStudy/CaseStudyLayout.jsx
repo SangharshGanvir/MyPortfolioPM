@@ -188,7 +188,7 @@ export const Steps = ({ items }) => (
 
 export const Results = ({ items }) => (
   <div className="bg-gradient-to-r from-primary/10 to-primary/5 border border-primary/20 rounded-lg p-8 md:p-12">
-    <div className={`grid gap-8 md:gap-12 sm:grid-cols-2 ${items.length >= 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
+    <div className={`grid gap-8 md:gap-12 sm:grid-cols-2 ${items.length >= 4 ? 'lg:grid-cols-4' : items.length === 3 ? 'lg:grid-cols-3' : ''}`}>
       {items.map(({ value, label, note }) => (
         <div key={label} className="text-center">
           <div className="text-4xl md:text-5xl font-bold text-white mb-3">{value}</div>
