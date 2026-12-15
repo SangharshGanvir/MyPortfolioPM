@@ -134,8 +134,8 @@ const About = () => {
           {/* Problems I like */}
           <FadeInSection delay={100}>
             <div className="space-y-6">
-              <h2 className="text-2xl md:text-3xl font-bold flex items-center gap-3">
-                <Lightbulb className="text-primary" />
+              <h2 className="text-2xl md:text-3xl font-bold flex items-start gap-3">
+                <Lightbulb className="text-primary shrink-0 mt-1 md:mt-1.5" aria-hidden="true" />
                 Problems I like working on
               </h2>
 
