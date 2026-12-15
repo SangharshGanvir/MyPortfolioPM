@@ -160,6 +160,20 @@ const About = () => {
                 </div>
 
                 <div className="card">
+                  <h3 className="text-lg font-semibold mb-3">One product, many brands</h3>
+                  <p className="text-gray-400 leading-relaxed">
+                    Every institution brings its own logo and colour, so the screens can't rely on one brand. Theming has to look right, and stay readable, whatever colour comes in.
+                  </p>
+                </div>
+
+                <div className="card">
+                  <h3 className="text-lg font-semibold mb-3">Software everyone can use</h3>
+                  <p className="text-gray-400 leading-relaxed">
+                    Students, parents and staff use these products on old phones, with tired eyes, or with a keyboard only. Meeting WCAG is where I start, not an extra.
+                  </p>
+                </div>
+
+                <div className="card">
                   <h3 className="text-lg font-semibold mb-3">Making AI explain itself</h3>
                   <p className="text-gray-400 leading-relaxed">
                     My recent case studies look at AI features people can actually trust, because the product shows why it suggested something.
