@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { LayoutDashboard, Layers, UserCheck, Workflow, Monitor, TrendingUp, Users, MessageSquare, Component, GraduationCap, Presentation } from 'lucide-react';
+import { LayoutDashboard, Layers, UserCheck, Workflow, Monitor, TrendingUp, Users, MessageSquare, Component, GraduationCap, Presentation, DoorOpen, Building2, ClipboardList, KeyRound, ShoppingBag, Palette, Accessibility } from 'lucide-react';
 import CaseStudyLayout, { Prose, CardGrid, Steps, Results, Figure } from '../../components/caseStudy/CaseStudyLayout';
 import { ModuleMap } from '../../components/caseStudy/Illustrations';
 import ImagePreview from '../../components/ImagePreview';
@@ -41,15 +41,51 @@ const sections = [
     ),
   },
   {
+    id: 'portals',
+    label: 'The portals',
+    icon: DoorOpen,
+    tinted: true,
+    title: 'One ERP, several front doors',
+    content: (
+      <>
+        <Prose>
+          <p>
+            The back office is only part of it. Around it sit separate portals for the other people an
+            institution deals with, from someone filling in their first application to a graduate years
+            later. Each one has its own users, its own jobs to do and its own idea of what "done" looks like.
+          </p>
+          <p>
+            The whole suite is white-label. Every institution brings its own logo and colour, and the product
+            has to look right in all of them, so nothing can depend on one fixed brand colour.
+          </p>
+        </Prose>
+        <div className="mt-10">
+          <CardGrid
+            items={[
+              { icon: Building2, title: 'Admin and staff', text: 'The back office where staff and faculty run academics, admissions, exams, finance, hostels and the rest.' },
+              { icon: GraduationCap, title: 'Student self-service', text: 'Requests, exams, fees and payments, timetables and learning, without a trip to the office.' },
+              { icon: ClipboardList, title: 'Online admission', text: 'The public journey for applicants and parents: registration, application forms, documents, tests and fee payment.' },
+              { icon: Users, title: 'Alumni', text: 'Directory, events, jobs, mentorship and donations, so graduates stay connected to the institution.' },
+              { icon: KeyRound, title: 'Sign-in', text: 'One central sign-in, password reset and one-time-password check in front of the portals.' },
+              { icon: ShoppingBag, title: 'Short-course storefront', text: 'A public store where anyone can find and pay for short courses and earn credentials.' },
+            ]}
+          />
+        </div>
+      </>
+    ),
+  },
+  {
     id: 'role',
     label: 'My role',
     icon: UserCheck,
-    tinted: true,
     title: 'What I do',
     content: (
       <CardGrid
+        columns="md:grid-cols-2"
         items={[
-          { icon: Layers, title: 'Design across all six modules', text: 'End-to-end UI/UX for web and mobile, from the first requirement to the screens developers build.' },
+          { icon: Layers, title: 'Design across modules and portals', text: 'End-to-end UI/UX for web and mobile, from the first requirement to the screens developers build, in the back office and the portals around it.' },
+          { icon: Palette, title: 'Theming and settings', text: "I designed the white-label theming that applies each institution's colour across the product, and the settings people use to make it their own: text size, light and dark mode, right-to-left languages and sidebar style." },
+          { icon: Accessibility, title: 'Accessibility', text: 'I brought the student portal up to WCAG 2.2 AA: a skip link, a clear focus ring, status colours dark enough to read, and layouts that hold up with larger text and spacing.' },
           { icon: MessageSquare, title: 'Main design contact for clients', text: 'I run requirement workshops with institutions, present solutions to them, and change the design based on what they tell me.' },
           { icon: Component, title: 'The design system', text: 'I built the shared library of 100+ components that every module now uses.' },
           { icon: GraduationCap, title: 'Mentoring', text: 'I mentor junior designers through critique sessions, design reviews and UX workshops.' },
@@ -63,6 +99,7 @@ const sections = [
     id: 'process',
     label: 'How I work',
     icon: Workflow,
+    tinted: true,
     title: 'How a feature gets designed',
     content: (
       <Steps
@@ -80,7 +117,6 @@ const sections = [
     id: 'screens',
     label: 'Screens',
     icon: Monitor,
-    tinted: true,
     title: 'The kind of screens I design',
     content: (
       <>
@@ -112,6 +148,7 @@ const sections = [
     id: 'results',
     label: 'Results',
     icon: TrendingUp,
+    tinted: true,
     title: 'Results',
     content: (
       <>

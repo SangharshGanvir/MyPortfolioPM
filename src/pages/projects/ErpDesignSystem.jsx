@@ -1,5 +1,5 @@
-import { LayoutDashboard, HelpCircle, Boxes, FileCode2, RefreshCw, TrendingUp } from 'lucide-react';
-import CaseStudyLayout, { Prose, Results, Figure } from '../../components/caseStudy/CaseStudyLayout';
+import { LayoutDashboard, HelpCircle, Boxes, FileCode2, RefreshCw, TrendingUp, SearchCode, Layers, Paintbrush, Contrast, Ruler, Accessibility } from 'lucide-react';
+import CaseStudyLayout, { Prose, CardGrid, Results, Figure } from '../../components/caseStudy/CaseStudyLayout';
 import { DesignSystemCover, ComponentShowcase, HandoffSpec } from '../../components/caseStudy/Illustrations';
 import ImagePreview from '../../components/ImagePreview';
 
@@ -97,9 +97,52 @@ const sections = [
     ),
   },
   {
+    id: 'audit',
+    label: 'Auditing the code',
+    icon: SearchCode,
+    title: 'Figma is consistent. The code is next.',
+    content: (
+      <>
+        <Prose>
+          <p>
+            The library keeps the design consistent, but design is only half of it. The ERP's portals were
+            built at different times, by different teams, on different starting templates. Each one ended up
+            with its own colours, fonts and framework version, so a component that is identical in Figma can
+            come out slightly different in each portal.
+          </p>
+          <p>
+            To see how far apart they had drifted, I audited the front-end code of every portal. I read the
+            colour, type, spacing and component values straight from the stylesheets and layouts rather than
+            from screenshots, checked every colour's contrast against white, and compared the portals side by
+            side. What came out was clear: the runtime theming was already strong, but the foundations under
+            it were not shared.
+          </p>
+          <p>From that I wrote a proposal for one token layer that every portal can use:</p>
+        </Prose>
+        <div className="mt-8">
+          <CardGrid
+            items={[
+              { icon: Layers, title: 'One set of tokens', text: 'Colour, type, spacing, radius and shadow defined once and used by every portal, instead of each keeping its own copy.' },
+              { icon: Paintbrush, title: 'Brand colour set once', text: "The institution's colour goes into a single variable. A darker version is worked out from it automatically for text and links, so any brand colour stays readable." },
+              { icon: Contrast, title: 'Status colours that pass AA', text: 'Success, warning, error and info colours chosen to meet WCAG AA on white, taken from the accessibility work on the student portal.' },
+              { icon: Ruler, title: 'One spacing and shape scale', text: 'A 4-point spacing scale and a short list of corner radii and shadows, picked from the decisions that already worked best.' },
+              { icon: Accessibility, title: 'Accessibility built in', text: 'The focus ring and the text-size setting become shared tokens, so every portal gets them, not only the one that was fixed first.' },
+              { icon: FileCode2, title: 'One source for every format', text: 'Stylesheet variables and theme scripts generated from one token file, so they can no longer drift apart.' },
+            ]}
+          />
+        </div>
+        <p className="mt-8 text-gray-400 text-sm max-w-3xl">
+          This is the next stage of the design system: the proposal is written, and the work now is rolling it
+          out portal by portal. The audit itself stays internal, but I'm happy to talk through it on a call.
+        </p>
+      </>
+    ),
+  },
+  {
     id: 'results',
     label: 'Results',
     icon: TrendingUp,
+    tinted: true,
     title: 'Results',
     content: (
       <Results
