@@ -132,8 +132,8 @@ const sections = [
           />
         </div>
         <p className="mt-8 text-gray-400 text-sm max-w-3xl">
-          This is the next stage of the design system: the proposal is written, and the work now is rolling it
-          out portal by portal. The audit itself stays internal, but I'm happy to talk through it on a call.
+          This is the next stage of the design system. The proposal is written; the next step is rolling it out
+          one portal at a time. The audit itself stays internal, but I'm happy to talk through it on a call.
         </p>
       </>
     ),
