@@ -36,7 +36,7 @@ const PAGES = {
   },
   '/projects/mastersoft-erp': {
     title: `Mastersoft ERP Case Study | ${NAME}`,
-    description: 'How Sangharsh G Ganvir leads design for an ERP used by 100+ educational institutions: six modules, portals for students, applicants and alumni, white-label theming, accessibility and a shared design system.',
+    description: 'How Sangharsh G Ganvir leads design for a multi-tenant ERP used by 100+ institutions in India, the Philippines and the US: six modules, portals for students, applicants and alumni, white-label theming, accessibility and a shared design system.',
   },
   '/projects/erp-design-system': {
     title: `ERP Design System Case Study | ${NAME}`,
