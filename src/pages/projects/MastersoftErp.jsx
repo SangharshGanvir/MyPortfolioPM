@@ -192,7 +192,7 @@ const sections = [
         <Results
           items={[
             { value: '12%', label: 'Unfinished applications', note: 'down from about 40%' },
-            { value: 'Under 5', label: 'Minutes per student', note: 'down from 15 to 20' },
+            { value: '7–10', label: 'Minutes per student', note: 'down from 15 to 20' },
           ]}
         />
         <p className="mt-8 text-gray-300 leading-relaxed max-w-3xl">
