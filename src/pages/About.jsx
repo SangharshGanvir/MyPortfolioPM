@@ -13,6 +13,8 @@ const experience = [
     points: [
       'Own the design of an ERP used by 100+ institutions, across six modules: Academic, Examination, Finance, Hostel, Library and Reporting. Web and mobile.',
       'Built our design system: 100+ reusable components that cut design-to-development handoff time by about 30%.',
+      "Designed the white-label theming and user settings (text size, light and dark mode, right-to-left) across the ERP's portals, and brought the student portal to WCAG 2.2 AA.",
+      'Audited the front-end code of every portal against the design system, and proposed one shared set of design tokens to bring colour, type, spacing and accessibility in line.',
       'Run requirement workshops with client institutions, present the designs, and rework them based on what their staff tell us.',
       'Mentor junior designers through design reviews and critique sessions.',
       'Present to leadership, and build prototypes that help the sales team win and grow client accounts.',
